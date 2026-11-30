@@ -8,6 +8,7 @@ Everything in this repository is published at **https://pockets.msar.me/signals*
 
 | Week ending | Page |
 | --- | --- |
+| 30 Nov 2026 | [Inbox-Signal-2026-11-30.html](https://pockets.msar.me/signals/file/Inbox-Signal-2026-11-30.html) |
 | 23 Nov 2026 | [Inbox-Signal-2026-11-23.html](https://pockets.msar.me/signals/file/Inbox-Signal-2026-11-23.html) |
 | 16 Nov 2026 | [Inbox-Signal-2026-11-16.html](https://pockets.msar.me/signals/file/Inbox-Signal-2026-11-16.html) |
 | 9 Nov 2026 | [Inbox-Signal-2026-11-09.html](https://pockets.msar.me/signals/file/Inbox-Signal-2026-11-09.html) |
@@ -27,6 +28,7 @@ Everything in this repository is published at **https://pockets.msar.me/signals*
 
 Every linked item from an issue is also available as an RSS 2.0 feed in `feed/`:
 
+- [feed/rss-2026-11-30.xml](https://pockets.msar.me/signals/feed/rss-2026-11-30.xml) (week of 23–30 Nov 2026)
 - [feed/rss-2026-11-23.xml](https://pockets.msar.me/signals/feed/rss-2026-11-23.xml) (week of 16–23 Nov 2026)
 - [feed/rss-2026-11-16.xml](https://pockets.msar.me/signals/feed/rss-2026-11-16.xml) (week of 9–16 Nov 2026)
 - [feed/rss-2026-11-09.xml](https://pockets.msar.me/signals/feed/rss-2026-11-09.xml) (week of 2–9 Nov 2026)

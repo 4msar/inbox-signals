@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inbox Signal — Week of 23–30 Nov 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+</head>
+<body>
+<style>
+:root{
+  --paper:#F2F3F0;
+  --surface:#FBFBF9;
+  --surface-2:#E9EBE6;
+  --line:#D3D7CF;
+  --line-soft:#E1E4DE;
+  --ink:#151C22;
+  --ink-2:#3D4952;
+  --ink-3:#69747C;
+  --accent:#0E6A60;
+  --accent-soft:#D6E7E4;
+  --alert:#9E3350;
+  --alert-soft:#F2DDE2;
+  --skip:#8A8F86;
+  --shadow:0 1px 2px rgba(21,28,34,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0C1116;
+    --surface:#121A21;
+    --surface-2:#18222A;
+    --line:#26333C;
+    --line-soft:#1D272F;
+    --ink:#DFE6E6;
+    --ink-2:#AAB6BA;
+    --ink-3:#7B8A90;
+    --accent:#4FC9B6;
+    --accent-soft:#12332F;
+    --alert:#EC8098;
+    --alert-soft:#331E25;
+    --skip:#6C7A7E;
+    --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0C1116;
+  --surface:#121A21;
+  --surface-2:#18222A;
+  --line:#26333C;
+  --line-soft:#1D272F;
+  --ink:#DFE6E6;
+  --ink-2:#AAB6BA;
+  --ink-3:#7B8A90;
+  --accent:#4FC9B6;
+  --accent-soft:#12332F;
+  --alert:#EC8098;
+  --alert-soft:#331E25;
+  --skip:#6C7A7E;
+  --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.mono{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+
+/* ---------- shell ---------- */
+.shell{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 24px 96px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:0;
+}
+@media (min-width:1000px){
+  .shell{grid-template-columns:216px minmax(0,1fr);column-gap:56px;padding-right:40px}
+  .masthead{grid-column:1/-1}
+}
+
+/* ---------- masthead ---------- */
+.masthead{
+  border-bottom:1px solid var(--line);
+  padding:56px 0 28px;
+  margin-bottom:40px;
+}
+.eyebrow{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--accent);
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  align-items:baseline;
+}
+.eyebrow .dim{color:var(--ink-3)}
+h1{
+  font-family:Newsreader,Georgia,serif;
+  font-weight:500;
+  font-size:clamp(2.6rem,6.5vw,4.1rem);
+  line-height:1.02;
+  letter-spacing:-.02em;
+  margin:.28em 0 .12em;
+  text-wrap:balance;
+}
+h1 em{font-style:italic;color:var(--accent);font-weight:400}
+.standfirst{
+  font-family:Newsreader,Georgia,serif;
+  font-size:1.2rem;
+  line-height:1.5;
+  color:var(--ink-2);
+  max-width:60ch;
+  margin:0 0 30px;
+}
+.correction{
+  border:1px solid var(--alert);
+  background:var(--alert-soft);
+  border-radius:3px;
+  padding:14px 20px 16px;
+  margin:0 0 26px;
+  max-width:64ch;
+  font-size:.92rem;
+  color:var(--ink-2);
+}
+.correction b{color:var(--alert);font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:6px}
+.tally{
+  display:flex;
+  flex-wrap:wrap;
+  gap:0;
+  border:1px solid var(--line);
+  border-radius:2px;
+  background:var(--surface);
+  overflow:hidden;
+  width:fit-content;
+  max-width:100%;
+}
+.tally div{
+  padding:12px 22px 13px;
+  border-right:1px solid var(--line);
+  min-width:104px;
+}
+.tally div:last-child{border-right:0}
+.tally b{
+  display:block;
+  font-family:Newsreader,Georgia,serif;
+  font-size:1.75rem;
+  font-weight:500;
+  line-height:1;
+  font-variant-numeric:tabular-nums;
+}
+.tally span{
+  display:block;
+  font-family:"IBM Plex Mono",monospace;
+  font-size:10px;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  color:var(--ink-3);
+  margin-top:7px;
+}
+.tally .hot b{color:var(--alert)}
+.tally .good b{color:var(--accent)}
+@media (max-width:560px){
+  .tally{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  .tally div{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .tally div:nth-child(2n){border-right:0}
+  .tally div:nth-child(n+3){border-bottom:0}
+}
+
+/* ---------- rail ---------- */
+.rail{display:none}
+@media (min-width:1000px){
+  .rail{
+    display:block;
+    position:sticky;
+    top:24px;
+    align-self:start;
+    max-height:calc(100vh - 48px);
+    overflow-y:auto;
+  }
+}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  align-items:baseline;
+  text-decoration:none;
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11.5px;
+  letter-spacing:.045em;
+  text-transform:uppercase;
+  color:var(--ink-3);
+  padding:7px 0 7px 12px;
+  border-left:2px solid var(--line-soft);
+  transition:color .15s,border-color .15s;
+}
+.rail a:hover,.rail a:focus-visible{color:var(--ink)}
+.rail a.on{color:var(--accent);border-left-color:var(--accent)}
+.rail a .n{font-variant-numeric:tabular-nums;color:var(--ink-3);opacity:.7}
+.rail .railhead{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:10px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--ink-3);
+  padding-bottom:10px;
+  margin-bottom:4px;
+  border-bottom:1px solid var(--line);
+}
+.progress{
+  margin-top:22px;
+  padding-top:16px;
+  border-top:1px solid var(--line);
+  font-family:"IBM Plex Mono",monospace;
+  font-size:10.5px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--ink-3);
+}
+.bar{height:3px;background:var(--line-soft);margin-top:9px;border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.reset{
+  margin-top:12px;background:none;border:0;padding:0;cursor:pointer;
+  font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3);text-decoration:underline;
+  text-underline-offset:3px;
+}
+.reset:hover{color:var(--ink)}
+
+/* ---------- sections ---------- */
+section{margin:0 0 64px;scroll-margin-top:20px}
+.sechead{
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+  border-bottom:1.5px solid var(--ink);
+  padding-bottom:8px;
+  margin-bottom:8px;
+}
+.sechead h2{
+  font-family:Newsreader,Georgia,serif;
+  font-weight:500;
+  font-size:1.65rem;
+  letter-spacing:-.01em;
+  margin:0;
+  flex:1;
+}
+.sechead .count{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  letter-spacing:.1em;
+  color:var(--ink-3);
+  font-variant-numeric:tabular-nums;
+}
+.secnote{
+  font-size:.9rem;
+  color:var(--ink-3);
+  margin:0 0 22px;
+  max-width:62ch;
+}
+
+/* ---------- items ---------- */
+.item{
+  border-bottom:1px solid var(--line-soft);
+  padding:20px 0 22px;
+  display:grid;
+  grid-template-columns:22px minmax(0,1fr);
+  column-gap:14px;
+}
+.item:last-child{border-bottom:0}
+.item > .tick{grid-column:1;grid-row:1;justify-self:start}
+.item > div{grid-column:2;grid-row:1;min-width:0}
+.item h3{
+  font-family:Newsreader,Georgia,serif;
+  font-weight:600;
+  font-size:1.24rem;
+  line-height:1.28;
+  letter-spacing:-.005em;
+  margin:0 0 6px;
+  text-wrap:balance;
+}
+.item p{margin:0 0 8px;color:var(--ink-2);max-width:66ch}
+.item p strong{color:var(--ink);font-weight:600}
+.meta{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+  margin-bottom:7px;
+}
+.src{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:10px;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  color:var(--accent);
+  background:var(--accent-soft);
+  padding:3px 7px 2px;
+  border-radius:2px;
+  white-space:nowrap;
+}
+.tag{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:10px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--ink-3);
+  border:1px solid var(--line);
+  padding:2px 7px 1px;
+  border-radius:2px;
+}
+.tag.paywall{color:var(--ink-3)}
+.tag.promo{color:var(--alert);border-color:var(--alert)}
+.go{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  letter-spacing:.05em;
+  color:var(--accent);
+  text-decoration:none;
+  border-bottom:1px solid transparent;
+  white-space:nowrap;
+}
+.go:hover,.go:focus-visible{border-bottom-color:var(--accent)}
+.go::after{content:" ↗"}
+
+/* read checkbox */
+.tick{
+  appearance:none;
+  -webkit-appearance:none;
+  width:15px;height:15px;
+  margin:7px 0 0;
+  border:1.5px solid var(--line);
+  border-radius:2px;
+  background:var(--surface);
+  cursor:pointer;
+  position:relative;
+  transition:background .15s,border-color .15s;
+}
+.tick:hover{border-color:var(--accent)}
+.tick:checked{background:var(--accent);border-color:var(--accent)}
+.tick:checked::after{
+  content:"";position:absolute;left:4px;top:1px;width:4px;height:8px;
+  border:solid var(--paper);border-width:0 2px 2px 0;transform:rotate(42deg);
+}
+.tick:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.item:has(.tick:checked) h3,
+.item:has(.tick:checked) p,
+.item:has(.tick:checked) .meta{opacity:.42}
+
+/* ---------- top picks ---------- */
+.picks{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:3px;
+  padding:6px 26px 10px;
+  box-shadow:var(--shadow);
+}
+.picks .item{grid-template-columns:22px 36px minmax(0,1fr);align-items:start}
+.picks .item > .tick{grid-column:1;grid-row:1}
+.picks .item > .rank{grid-column:2;grid-row:1}
+.picks .item > div:not(.rank){grid-column:3;grid-row:1;min-width:0}
+.rank{
+  font-family:Newsreader,Georgia,serif;
+  font-size:1.5rem;
+  font-weight:500;
+  color:var(--accent);
+  line-height:1.1;
+  font-variant-numeric:tabular-nums;
+  padding-top:2px;
+}
+.picks .item{border-bottom:1px solid var(--line-soft)}
+
+/* ---------- quick hits ---------- */
+.hits{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.hits li{
+  padding:11px 0;
+  border-bottom:1px solid var(--line-soft);
+  color:var(--ink-2);
+  font-size:.945rem;
+  max-width:74ch;
+}
+.hits li:last-child{border-bottom:0}
+.hits b{color:var(--ink);font-weight:600}
+
+/* ---------- skip ---------- */
+.skipbox{
+  border:1px dashed var(--line);
+  border-radius:3px;
+  padding:18px 24px 20px;
+}
+.skipbox ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+.skipbox li{
+  color:var(--skip);
+  font-size:.92rem;
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  gap:10px;
+}
+.skipbox .who{
+  font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;
+  text-transform:uppercase;padding-top:4px;white-space:normal;color:var(--ink-3);
+}
+
+/* ---------- footer ---------- */
+.colophon{
+  border-top:1px solid var(--line);
+  padding-top:24px;
+  margin-top:8px;
+  font-family:"IBM Plex Mono",monospace;
+  font-size:11px;
+  line-height:1.9;
+  letter-spacing:.04em;
+  color:var(--ink-3);
+  max-width:70ch;
+}
+@media (min-width:1000px){.colophon{grid-column:2}}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+
+/* ---------- scroll-to-top FAB ---------- */
+.totop{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--ink-2);
+  box-shadow:var(--shadow);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  opacity:0;
+  transform:translateY(8px);
+  pointer-events:none;
+  transition:opacity .18s,transform .18s,border-color .15s,color .15s;
+  z-index:20;
+}
+.totop svg{width:16px;height:16px;display:block}
+.totop.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.totop:hover,.totop:focus-visible{border-color:var(--accent);color:var(--accent)}
+.totop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- mobile section nav ---------- */
+.mnav{display:flex;gap:8px;overflow-x:auto;position:sticky;top:0;z-index:15;background:var(--paper);padding:10px 0;margin:0 -24px 24px;padding-left:24px;padding-right:24px;border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.mnav::-webkit-scrollbar{display:none}
+.mnav a{flex:0 0 auto;text-decoration:none;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 12px;white-space:nowrap}
+.mnav a span{opacity:.6;margin-left:4px}
+.mnav a.on{color:var(--accent);border-color:var(--accent)}
+@media (min-width:1000px){.mnav{display:none}}
+.item p,.hits li,.skipbox li span{overflow-wrap:anywhere}
+.hits .go{white-space:normal}
+@media (max-width:560px){
+  .shell{padding:0 16px 96px}
+  .mnav{margin:0 -16px 20px;padding-left:16px;padding-right:16px}
+  .masthead{padding:32px 0 22px;margin-bottom:24px}
+  .picks{padding:4px 14px 8px}
+  .picks .item{grid-template-columns:22px 26px minmax(0,1fr)}
+  .item h3{font-size:1.14rem}
+  .skipbox{padding:14px 14px 16px}
+  .skipbox ul{grid-template-columns:minmax(0,1fr)}
+  .skipbox li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .skipbox .who{white-space:normal}
+  .sechead h2{font-size:1.4rem}
+}
+@media (max-width:999px){.shell{grid-template-columns:minmax(0,1fr)}}
+main{min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+img,svg,video,iframe{max-width:100%}
+.item,.picks,.skipbox,.hits li,.tally{min-width:0}
+.masthead h1,.standfirst,.eyebrow{overflow-wrap:anywhere}
+@media (max-width:760px){
+  .shell{padding:0 16px 88px}
+  .mnav{margin:0 -16px 20px;padding-left:16px;padding-right:16px}
+  .masthead{padding:28px 0 20px;margin-bottom:22px}
+  .standfirst{font-size:1.05rem}
+  .item{grid-template-columns:18px minmax(0,1fr);column-gap:10px;padding:16px 0 18px}
+  .item h3{font-size:1.12rem}
+  .item p{font-size:.97rem}
+  .picks{padding:2px 14px 6px}
+  .picks .item{grid-template-columns:18px 24px minmax(0,1fr);column-gap:8px}
+  .meta{gap:6px}
+  .src{white-space:normal}
+  .sechead{gap:8px;flex-wrap:wrap}
+  .totop{right:14px;bottom:14px}
+}
+@media (max-width:560px){
+  .tally{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tally div{min-width:0;padding:10px 12px;border-bottom:0!important;border-right:1px solid var(--line)!important}
+  .tally div:last-child{border-right:0!important}
+}
+@media (max-width:380px){
+  .tally div{min-width:0;padding:10px 12px}
+  .tally b{font-size:1.45rem}
+  h1{font-size:2.3rem}
+}
+@media (max-width:999px){.skipbox .who{white-space:normal;overflow-wrap:anywhere}.skipbox li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+
+
+
+<div class="shell">
+
+  <header class="masthead">
+    <div class="eyebrow">
+      <span>Week of 23–30 Nov 2026</span>
+      <span class="dim">Saiful Alam · newsletter@msar.me</span>
+    </div>
+    <h1>Inbox <em>Signal</em></h1>
+    <p class="standfirst">Anthropic's Rust rewrite of its Claude API and a Pragmatic Engineer account of a manager whose review queue fell to zero dominate for engineering leads: agent output is outrunning review. On the money side, AI took 82.7% of US venture dollars through Q3, while Nvidia's leadership reversal and Anthropic's slide below its IPO price moved the public markets.</p>
+    <div class="tally">
+      <div><b>174</b><span>Received</span></div>
+      <div class="good"><b>80</b><span>Worth reading</span></div>
+      <div><b>94</b><span>Skipped</span></div>
+    </div>
+  </header>
+
+  <nav class="rail" aria-label="Sections">
+    <div class="railhead">Contents</div>
+    <ol id="railList"><li><a href="#picks">The five, if you only read five <span class="n">5</span></a></li><li><a href="#ai">AI &amp; industry <span class="n">11</span></a></li><li><a href="#leadership">Engineering leadership <span class="n">6</span></a></li><li><a href="#essays">Essays &amp; arguments <span class="n">4</span></a></li><li><a href="#dev">Dev, DevOps &amp; tooling <span class="n">15</span></a></li><li><a href="#sysdesign">System design <span class="n">7</span></a></li><li><a href="#business">Product, founders &amp; business <span class="n">12</span></a></li><li><a href="#design">Design <span class="n">4</span></a></li><li><a href="#personal">Productivity &amp; personal <span class="n">2</span></a></li><li><a href="#pointer">Pointer, issues 771 and 772 <span class="n">14</span></a></li><li><a href="#hits">Quick hits <span class="n">11</span></a></li><li><a href="#skip">Safe to skip <span class="n">16</span></a></li></ol>
+    <div class="progress">
+      <span id="progText">0 of 0 read</span>
+      <div class="bar"><i id="progBar"></i></div>
+      <button class="reset" id="resetBtn" type="button">Clear ticks</button>
+    </div>
+  </nav>
+
+  <main>
+
+    <nav class="mnav" aria-label="Jump to section"><a href="#picks">The five, if you only read five <span>5</span></a><a href="#ai">AI &amp; industry <span>11</span></a><a href="#leadership">Engineering leadership <span>6</span></a><a href="#essays">Essays &amp; arguments <span>4</span></a><a href="#dev">Dev, DevOps &amp; tooling <span>15</span></a><a href="#sysdesign">System design <span>7</span></a><a href="#business">Product, founders &amp; business <span>12</span></a><a href="#design">Design <span>4</span></a><a href="#personal">Productivity &amp; personal <span>2</span></a><a href="#pointer">Pointer, issues 771 and 772 <span>14</span></a><a href="#hits">Quick hits <span>11</span></a><a href="#skip">Safe to skip <span>16</span></a></nav>
+
+<section id="picks"><div class="sechead"><h2>The five, if you only read five</h2><span class="count">5 items</span></div><p class="secnote">Ranked picks for an engineering lead at a software consultancy: the pieces that change how you advise a client on agent-era review, evals and delivery risk.</p>
+<div class="picks"><article class="item"><div class="rank">1</div><div><div class="meta"><span class="src">The Pragmatic Engineer</span><a class="go" href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in" target="_blank" rel="noopener">Read</a></div><h3>Anthropic rewrote its Claude API from Python to Rust in about five months, shipping generated code after light review</h3><p>Platform lead Katelyn Lesse says a few engineers took a few months. The team read only about 20% of the generated Rust closely, using the Python service as a test harness and shadow traffic until every response matched. Claude now runs a review classifier on each PR to decide whether a human is needed and how many reviewers, and teams stay at 5 to 8 people.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article><article class="item"><div class="rank">2</div><div><div class="meta"><span class="src">The Pragmatic Engineer (deep dives)</span><span class="tag promo">Excerpt</span><a class="go" href="https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge" target="_blank" rel="noopener">Read</a></div><h3>One EM's year: his team went from two reviewers per change to none, and output rose sharply</h3><p>Anton Zaides at HoneyBook says his team dropped from two people reviewing each change to nobody, which produced duplicated, buggy code, and a 10,000-line designer PR with dummy data got through. His own PR rate rose from about one a week to 20 or more, and parallel agent sessions went from 2 or 3 to 6 to 8. He argues EMs must go hands-on, or they cannot judge what the new flow produces.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article><article class="item"><div class="rank">3</div><div><div class="meta"><span class="src">Dev Interrupted</span><span class="tag promo">Excerpt</span><a class="go" href="https://substack.com/redirect/a035b54a-31d5-457a-888d-169541e4cb2b?j=eyJ1IjoiMm8ycnRvIn0.EnbnAdwZWwzkmjNHCkgS2E6NcOv9pcYapyFV2yIOPpk" target="_blank" rel="noopener">Read</a></div><h3>Agent-written PRs wait about five times longer for review, so measure cost per effective change</h3><p>LinearB's benchmarks show agent-written PRs waiting 17.6 hours for a first review, against 3.4 hours for human PRs. CEO Ori Keren argues AI made code cheap to write without making delivery faster, so teams should divide people plus token spend by the changes that merged, shipped and did not come back as rework.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article><article class="item"><div class="rank">4</div><div><div class="meta"><span class="src">The AI Corner</span><span class="tag paywall">Paywall</span><a class="go" href="https://www.the-ai-corner.com/p/forward-deployed-engineer-math-ai-startups" target="_blank" rel="noopener">Read</a></div><h3>Forward-deployed engineers are becoming the main route to enterprise AI, and margin discipline decides whether they build a moat or a services firm</h3><p>Four companies committed more than $7.6B to deployment efforts in 2026. MIT NANDA found customised tools built with outside partners reached deployment about 67% of the time, against about 33% for internal builds. In the ICONIQ survey, 39% of AI builders use FDEs for implementation or to cover missing features, which is delivery capacity that grows with each logo.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article><article class="item"><div class="rank">5</div><div><div class="meta"><span class="src">Marily Nika (AI Product Academy)</span><a class="go" href="https://marily.substack.com/p/your-ai-feature-demo-looks-cool-should" target="_blank" rel="noopener">Read</a></div><h3>Review AI features on their 20 worst outputs and their failure behaviour, not on the demo</h3><p>A demo shows the happy path, so Nika proposes a 55-minute go/no-go review built around the worst outputs, failure patterns and the product's reaction. Her example: if 90% of traffic always succeeds and the rest succeeds half the time, the overall rate is 95% while one segment has a poor experience. Each failure category gets one of three dispositions: acceptable at launch, acceptable with a guardrail, or blocker.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article></div>
+</section>
+<section id="ai"><div class="sechead"><h2>AI &amp; industry</h2><span class="count">11 items</span></div><p class="secnote">Deduped across TLDR, Latent Space, Meng Li, Nextool and others. Where sources disagree, the item says so.</p>
+
+<article class="item"><div><div class="meta"><span class="src">Anthropic research, via Nextool AI</span><a class="go" href="https://www.anthropic.com/research/working-with-ai" target="_blank" rel="noopener">Anthropic</a><a class="go" href="https://newsletter.nextool.ai/p/anthropic-reveals-why-simply-adopting-ai-isn-t-enough" target="_blank" rel="noopener">Nextool</a></div><h3>Anthropic's study of 58 companies finds AI gains come from redesigned workflows, and two-thirds reduced hiring</h3><p>Anthropic interviewed 66 people across 58 companies. Most AI value came from higher output rather than cost cutting, and two-thirds of companies reported hiring less because of AI. Only two saw AI directly remove a position, nine cut contractors, and faster coding is creating bottlenecks in review and decisions.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The AI Corner</span><a class="go" href="https://www.the-ai-corner.com/p/hugging-face-founders-nvidia-deal" target="_blank" rel="noopener">Read</a></div><h3>Nvidia agrees to buy Hugging Face for $12.93B, months after HF turned down $500M from Nvidia</h3><p>Late 2025 Nvidia reportedly offered $500M at a $7B valuation, which HF declined because it did not want a dominant investor. The newsletter's own arithmetic puts the price at about 86 times HF's revenue run-rate of more than $150M by August 2026. Whether the Hub stays neutral is, it says, too early to judge.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Meng Li, AI Disruption; Rohit</span><a class="go" href="https://aidisruption.ai/p/nvidia-after-jensen-huang-wall-street" target="_blank" rel="noopener">Read</a><a class="go" href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director" target="_blank" rel="noopener">Nvidia</a></div><h3>Nvidia removed Jensen Huang as CEO and reinstated him within 11 days, and the stock swung about $954B</h3><p>As reported in the newsletters, the stepdown was announced on Nov 12, the same period when Q3 FY2027 revenue of $115.8B (up 103%) was reported. Reuters reported an SEC review on Nov 20, shares fell about 14%, and the board reinstated Huang on Nov 23, when the stock rose about 31% in a day. The figures are the newsletters' own, not checked against filings.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Meng Li, AI Disruption</span><span class="tag paywall">Paywall</span><a class="go" href="https://aidisruption.ai/p/anthropic-below-ipo-price-ai-model" target="_blank" rel="noopener">Read</a></div><h3>Anthropic fell 12.6% below its $83 IPO price on Nov 24, raising the profit question for model companies</h3><p>Anthropic closed at $76.60 on Nov 24, below its $83 offering price. The author says investors pay for capability, enterprise growth and infrastructure demand, and now ask how much profit each extra dollar of AI revenue actually leaves once compute and training are paid. The preview is truncated, so no profit data is given.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR AI, Tanya (Agentic Engineering), The Batch</span><span class="tag paywall">Paywall</span><a class="go" href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/" target="_blank" rel="noopener">Read</a><a class="go" href="https://www.wsj.com/tech/ai/riemann-hypothesis-anthropic-math-levent-alpoge-75351bcb" target="_blank" rel="noopener">WSJ</a></div><h3>An Anthropic mathematician reports a Lean-checked Riemann Hypothesis proof, and the Lean community says it compiles</h3><p>Levent Alpöge released a Lean library of about 17 million lines on Nov 20. The Lean and Mathlib communities say it compiles and proves the stated statement, and a WSJ report says two independent groups verified it. Reviewers still need to confirm the theorem states the real hypothesis without redefining symbols.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Nextool AI</span><a class="go" href="https://newsletter.nextool.ai/p/microsoft-warns-of-a-new-era-of-automated-cyberattacks" target="_blank" rel="noopener">Read</a></div><h3>Microsoft says the ARTEX pentest framework can give attackers privileged access in minutes</h3><p>Microsoft Threat Intelligence found widespread abuse of ARTEX, an AI penetration-testing framework in which several agents plan, execute and verify attacks, and attackers can switch models. Under certain conditions it can reach persistent, privileged access within minutes, using existing techniques, so behavioural detection is more reliable than static signatures.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Nextool AI</span><a class="go" href="https://newsletter.nextool.ai/p/microsoft-warns-of-a-new-era-of-automated-cyberattacks" target="_blank" rel="noopener">Read</a></div><h3>Character.AI's bankrupt estate plans to auction chat histories from 21 million US accounts</h3><p>The proposed sale includes chat histories from 21 million US accounts, more than 2.1 million of them minors, plus IP addresses. Attorneys general from 42 states oppose it, warning that buyers would not have to honour existing privacy policies. The auction is scheduled for December 1 with one disclosed bidder.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Meng Li, AI Disruption (citing Deutsche Bank)</span><span class="tag paywall">Truncated</span><a class="go" href="https://aidisruption.ai/p/physical-ai-winner-undecided-global" target="_blank" rel="noopener">Read</a></div><h3>Physical-AI funding reached $54B by September 2026, more than all of 2025's $24B</h3><p>The newsletter cites a Deutsche Bank report published in September. The technical path is unsettled, with real and simulated data, world models and vision-language-action models all in play, while capital is already spread across model companies, robot makers and infrastructure.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">State of AI</span><a class="go" href="https://stateai.substack.com/p/self-pruning-transformers-memonce-memory-cache" target="_blank" rel="noopener">Read</a></div><h3>Self-pruning transformers cut inference FLOPs by 8 to 34%, and MemOnce cuts the memory state cache by 1,313x</h3><p>Model Carving trains transformers to drop their own components while reaching lower validation loss than full-depth baselines trained with up to 1.7x more compute. MemOnce reduces the memory state cache by 1,313x at 1M-token contexts, and DICE speeds up speculative decoding by up to 24.6%. These are the papers' own reported results.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR AI, TLDR Dev</span><a class="go" href="https://www.paradigm3.org/research/swarms" target="_blank" rel="noopener">Read</a></div><h3>Swarms do not yet beat a single agent at equal token budgets; the earlier swarm premium looks like stale single agents</h3><p>Swarm configurations finish faster but less efficiently than single agents at equal token budgets, and quality degrades as swarms grow. With fresh context resets, single agents outperform swarms, which suggests current swarms mainly speed up compute rather than add capability.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The AI Corner (Sorkin interview with Satya Nadella)</span><a class="go" href="https://www.the-ai-corner.com/p/satya-nadella-ai-interview-takeaways" target="_blank" rel="noopener">Read</a></div><h3>Nadella argues trailing the frontier by 3 to 6 months is a sound strategy at 5 to 20% of the compute</h3><p>In a secondhand summary of a 31-minute interview, Nadella says a lag of 3 to 6 months at 5%, 10% or 20% of the same compute is a good place to be. He also describes a software factory in which the team that builds a product is itself rebuilt as a factory. Figures are as quoted by the post.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+</section>
+<section id="leadership"><div class="sechead"><h2>Engineering leadership</h2><span class="count">6 items</span></div><p class="secnote">How teams and leads are adapting their practice to AI-written code and coordination costs.</p>
+
+<article class="item"><div><div class="meta"><span class="src">Engineering Leadership (Gregor Ojstersek)</span><span class="tag paywall">Partly paywalled</span><a class="go" href="https://newsletter.eng-leadership.com/p/how-stripe-openai-and-spotify-build" target="_blank" rel="noopener">Read</a></div><h3>Stripe's coding agents open more than 1,000 PRs a week, all AI-written and human-reviewed</h3><p>Stripe's Minions take a task and open a PR autonomously, with mandatory human review. As of February 2026, Stripe was merging over 1,000 such PRs every week. The OpenAI and Spotify sections of the piece are paywalled.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Engineering Leadership (Gregor Ojstersek, Jean Hsu)</span><a class="go" href="https://newsletter.eng-leadership.com/p/how-to-expand-your-leadership-range" target="_blank" rel="noopener">Read</a></div><h3>Leaders need a range of styles, and most over-rely on one or two</h3><p>Citing Daniel Goleman's HBR research on six leadership styles, the authors say leaders who could draw on four or more built the best climate and results. Their practical step is to change one style for two weeks, such as adding democratic or authoritative if you default to soft.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Leadership in Tech (Mike Fisher)</span><span class="tag promo">Digest summary</span><a class="go" href="https://leadershipintech.com/links/23811/2c8b17c2-c8a5-4928-93ea-ce276b049077/email" target="_blank" rel="noopener">Read</a></div><h3>Reorganisations cost more than they look: changing team membership can cost about twelve weeks of productivity</h3><p>Employees faced 10 planned enterprise changes in 2022, against 2 in 2016, while willingness to support them nearly halved. Fisher says changing team membership can cost roughly twelve weeks of lost productivity, and advises making sure people understand why before the next reorg.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Leadership in Tech (Mike Fisher)</span><span class="tag promo">Digest summary</span><a class="go" href="https://leadershipintech.com/links/23842/2c8b17c2-c8a5-4928-93ea-ce276b049077/email" target="_blank" rel="noopener">Read</a></div><h3>Ask someone two levels down to explain your strategy back to you, then listen to what got lost</h3><p>Fisher uses the Lord Raglan charge to show how a message loses meaning at each handoff. The fix is simple but rare: ask someone two levels down to explain the strategy, then listen to the gaps.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Warikoo</span><a class="go" href="https://warikoo.substack.com/p/2711-why-are-most-managers-terrible" target="_blank" rel="noopener">Read</a></div><h3>Most managers were promoted for a work style their teams cannot copy</h3><p>He argues an individual contributor who wins through constant hustle is promoted because the manager sees only the outcome, and the same hidden weakness then costs five people instead of one. His advice is to find the one part of the new role you cannot yet do well.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Software Architecture Guild</span><a class="go" href="https://softwarearchitectureguild.substack.com/p/architect-as-communicator" target="_blank" rel="noopener">Read</a></div><h3>Architects should be communicators, not messengers</h3><p>The author says architects talk to four audiences (developers, product managers, leaders and operations) about the same system. They should adapt the message while keeping the reasoning intact, build deliberate views that drop everything except what decides the current question, and introduce people to each other rather than relay every conversation. No figures.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+</section>
+<section id="essays"><div class="sechead"><h2>Essays &amp; arguments</h2><span class="count">4 items</span></div><p class="secnote">Longer pieces on judgement, the cost of old rules and what makes engineering work matter.</p>
+
+<article class="item"><div><div class="meta"><span class="src">John Cutler (The Beautiful Mess)</span><a class="go" href="https://cutlefish.substack.com/p/tbm-453-how-to-get-unstuck-without" target="_blank" rel="noopener">Read</a></div><h3>Career self-improvement borrows selectively from philosophy and turns workplace struggle into personal failure</h3><p>Cutler argues corporate advice takes a little Stoicism, Buddhism and Christian ethics without the parts about justice, interdependence and challenging injustice, so every workplace tension gets read as a flaw in the self. He offers five modes as a loose lens rather than a ladder. No figures; a long essay.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Leadership in Tech (Devon C. Estes)</span><span class="tag promo">Digest summary</span><a class="go" href="https://leadershipintech.com/links/23815/2c8b17c2-c8a5-4928-93ea-ce276b049077/email" target="_blank" rel="noopener">Read</a></div><h3>Long-held engineering rules may outlive the costs that justified them</h3><p>Peer code review, avoiding knowledge silos and deep specialisation exist because of costs that AI tools have cut, so leaders should ask whether the original cost still exists before trusting a gut feeling. No figures.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The Hagakure (Paulo André)</span><a class="go" href="https://hagakure.substack.com/p/notes-from-the-week-282" target="_blank" rel="noopener">Read</a></div><h3>Dropping AI into a dysfunctional organisation kills good things faster</h3><p>Three short notes: simulating empathy is not creating connection, under pressure people fall back on what they have rehearsed, and injecting AI into a dysfunctional organisation is like taking antibiotics for a viral infection. Opinion, with no data.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Refactoring (Luca Rossi)</span><a class="go" href="https://substack.com/redirect/8cfd60bc-4d73-4555-a884-b608fa2c5110?j=eyJ1IjoiMm8ycnRvIn0.EnbnAdwZWwzkmjNHCkgS2E6NcOv9pcYapyFV2yIOPpk" target="_blank" rel="noopener">Read</a></div><h3>AI made shipping the current feature easy, but not setting up the next one</h3><p>Francisco Trindade argues a messy codebase burns more tokens on every change, so quality now shows up directly in time and money, and engineers must build guardrails once code review breaks down. The reading list also frames AI panic as treating intelligence like gold that elites must control. Thin: one paragraph per reading.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+</section>
+<section id="dev"><div class="sechead"><h2>Dev, DevOps &amp; tooling</h2><span class="count">15 items</span></div><p class="secnote">Incidents and tooling results, with the numbers behind them.</p>
+
+<article class="item"><div><div class="meta"><span class="src">TLDR Dev, TLDR AI, TLDR Founders</span><span class="tag promo">Vendor launch</span><a class="go" href="https://code.claude.com/docs/en/claude-ship" target="_blank" rel="noopener">Read</a></div><h3>Anthropic's Claude Ship runs three agents for review, fixes and approval, and repo policy decides what merges</h3><p>Code Review flags issues, PR Steward pushes fixes, and Claude Approvals checks changes against a team's approval policy. It is available on Team and Enterprise plans for GitHub repos and is triggered by /ship in Claude Code.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Dev (Will Larson)</span><a class="go" href="https://lethain.com/small-changes/" target="_blank" rel="noopener">Read</a></div><h3>A CI check that sends small changes down a lighter review path</h3><p>Imprint weighs diff size, the author's history in the affected services, and whether automated review flagged high-priority issues. Small changes get a lighter review path.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Dev (jonmagic)</span><a class="go" href="https://jonmagic.com/posts/trying-over-and-over-to-build-a-continuous-software-machine" target="_blank" rel="noopener">Read</a></div><h3>An overnight coding agent rebuilt as an orchestrator produced 137 verified commits in about 24 hours</h3><p>Orchestration moved into code, covering state, retries and independent review. The engine still hit a scheduler deadlock during the run.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Dev, TLDR (Tomassetti)</span><a class="go" href="https://tomassetti.me/legacy-modernization-llms-large-translation-consistency" target="_blank" rel="noopener">Read</a><a class="go" href="https://tomassetti.me/legacy-modernization-llms-measured/" target="_blank" rel="noopener">Cost</a></div><h3>A legacy translation of 600,000 lines to Java across 49 Claude Code sessions drifted, with 20 copies of one helper</h3><p>Deterministic generators gave the most uniform code, while independent translations drifted, with 20 implementations of one date-conversion helper. The first pass over more than 500,000 source lines costs about $1,100 at API prices.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR DevOps</span><a class="go" href="https://planetscale.com/blog/building-planetscale-with-insights-agent" target="_blank" rel="noopener">Read</a></div><h3>PlanetScale's agent added an index that made a query slower; a hidden 645-item IN list was the cause</h3><p>Removing the IN list and filtering in Ruby cut average query time from 28.5 ms to 1.95 ms. Reordering a feature-flag check cut database lookups from 28.7M to 8.3M a day.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR DevOps (Cloudflare)</span><a class="go" href="https://blog.cloudflare.com/probing-dns-at-cloudflare/" target="_blank" rel="noopener">Read</a></div><h3>A scheduling bug left Cloudflare DNS changes unpublished for hours while health checks stayed green</h3><p>Flamingo now writes timestamped TXT records and queries authoritative servers and 1.1.1.1 from every data centre, so a stalled publish is visible.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR IT</span><a class="go" href="https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656" target="_blank" rel="noopener">Read</a></div><h3>Microsoft's final outage report: a Windows defect went unnoticed for months, then over 80% of gateway servers stopped responding</h3><p>At peak, more than 80% of North American M365 gateway servers were unresponsive. The report finds gaps in load testing, failover and capacity.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">DevOps Bulletin (Mohamed)</span><a class="go" href="https://www.devopsbulletin.com/p/digest-242-1passwords-backend-breach" target="_blank" rel="noopener">Read</a></div><h3>Retire DNS records in the same workflow as the infrastructure, or dangling records get taken over</h3><p>Intruder took over five US Treasury subdomains for about $3 each, because DNS records still pointed at released AWS Elastic IPs. The author argues teardown should remove or update the record, let caches expire, then release the address. The same digest reports 1Password's backend breach.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR DevOps (Chainguard)</span><span class="tag promo">Vendor</span><a class="go" href="https://www.chainguard.dev/unchained/dogfooding-checks-and-workspaces-hard-lessons-from-3-000-repos" target="_blank" rel="noopener">Read</a></div><h3>Chainguard moved thousands of daily builds off GitHub Actions; its CVE agents hit 97 to 98% weekly success</h3><p>Package bumps auto-merge about 99% of the time across 3,000 repos, according to the vendor's own account. Release queues stop stalling during cloud outages.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Dev</span><a class="go" href="https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms" target="_blank" rel="noopener">Read</a></div><h3>Hugging Face ran 1,000 agents for nine days, producing 8,500 merged PRs and a small chatbot</h3><p>The run generated 175,000 messages and built PyBot, a pure Python chatbot that matched SmolLM-360M on everyday conversations in its evaluation. The bottlenecks it exposed were inference, tool calls and Git.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Dev</span><a class="go" href="https://useautumn.com/blog/moving-credit-deductions-off-redis-and-onto-kafka" target="_blank" rel="noopener">Read</a></div><h3>Autumn moved credit deductions from Redis to a Kafka log, and P99 latency fell from 108 ms to 25 ms</h3><p>Autumn gave each customer one balance writer on an ordered Kafka log, with Postgres catching up in batches. Weekly check and track volume rose 28% over the same period.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Refactoring (Luca Rossi)</span><span class="tag paywall">Paywall</span><span class="tag promo">Partnership</span><a class="go" href="https://refactoring.fm/p/durable-execution-for-agents" target="_blank" rel="noopener">Read</a></div><h3>Retry transient failures, return semantic ones to the model, and enforce never-twice rules in the database</h3><p>Luca's split: the runtime retries timeouts and 5xx errors, agents treat unexpected tool output as information, and the database enforces anything that must not happen twice, via a uniqueness constraint or idempotency key. METR's update says its task-length doubling has shortened to 3.6 months.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Dr Milan Milanović</span><a class="go" href="https://newsletter.techworld-with-milan.com/p/agents-write-99-of-my-code-here-is" target="_blank" rel="noopener">Read</a></div><h3>Agents wrote 99% of one engineer's code, and an ETH Zurich study found rules files raised cost by 20%</h3><p>He says agents wrote 99% of his code once hallucinations became rare with Opus 4.5. A nightly load went from 15 to 16 minutes to over 30, then to 11 after six missing index columns were added. These are his own anecdotes.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">React Digest</span><span class="tag promo">Digest blurb</span><a class="go" href="https://reactdigest.net/links/23832/d3163abd-cae3-439e-a751-83f451874329/email" target="_blank" rel="noopener">Read</a></div><h3>AI coding agents pass only about half of key web best-practice checks without guidance</h3><p>Philip Walton reports failures on keyboard focus, motion sensitivity and insecure HTML. Modern Web Guidance, which gives agents web platform knowledge, raises the pass rate to about 90%. Read from the digest blurb; the full article was not opened.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Fireship Bytes</span><span class="tag promo">Promo</span><a class="go" href="https://c5e21242.click.convertkit-mail.com/75u5p4vzxqh8h8kz9m3fzhwwol6xnunh02g3/25h2h9u3568voph3h4/aHR0cHM6Ly9yZXlsby5kZXYvYmxvZy9yZXlsby1taWdyYXRl" target="_blank" rel="noopener">Read</a></div><h3>A declarative schema.sql as the agent-friendly alternative to ORM migrations</h3><p>Tyler argues ORM DSLs limit SQL's power and make agents worse, and promotes Reylo Migrate, which models the whole database in one schema.sql with preflight checks on a shadow database. No benchmarks are given.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+</section>
+<section id="sysdesign"><div class="sechead"><h2>System design</h2><span class="count">7 items</span></div><p class="secnote">Failure modes, data-store choices and the numbers that justify them.</p>
+
+<article class="item"><div><div class="meta"><span class="src">System Design Nuggets</span><a class="go" href="https://designgurus.substack.com/p/the-hidden-cost-of-microservices" target="_blank" rel="noopener">Read</a></div><h3>Each synchronous hop multiplies failure: three 99.9% dependencies give about 99.7% availability</h3><p>That is roughly 26 hours of downtime a year instead of 8.8. Ten serial dependencies give about 99.0%. Fanning out to 100 backends that each have a 1% chance of a slow response makes at least one slow about 63% of the time. These are the author's illustrations.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">System Design Nuggets</span><span class="tag paywall">Truncated</span><a class="go" href="https://designgurus.substack.com/p/the-backend-engineers-on-call-guide" target="_blank" rel="noopener">Read</a></div><h3>Retry storms: three layers with three retries each can turn one request into 27 calls at the bottom</h3><p>Retries at every layer keep a recovered dependency overloaded, a metastable failure. The guide's fixes: retry at one layer, use backoff with full jitter, cap retries near 10% extra load, and add circuit breakers and idempotency keys. It also notes pool exhaustion shows up as latency with healthy CPU.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">System Design Nuggets</span><span class="tag paywall">Truncated</span><a class="go" href="https://designgurus.substack.com/p/8-event-driven-architecture-patterns" target="_blank" rel="noopener">Read</a></div><h3>Event-driven failures are silent, so consumers must be idempotent</h3><p>Event-driven systems lose, duplicate or reorder messages without crashing, and a consumer can fall six hours behind before anyone notices. Delivery is at-least-once in practice and ordering holds only within a key. The preview cuts off after pattern 2 of 8.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">System Design Nuggets</span><a class="go" href="https://designgurus.substack.com/p/how-to-prevent-hot-keys-and-hot-partitions" target="_blank" rel="noopener">Read</a></div><h3>Sharding balances keys, not traffic, so one hot key still saturates one node</h3><p>The piece cites DynamoDB's per-partition limits of about 3,000 read and 1,000 write units a second. A local cache with 1 to 5 second TTLs across 100 instances cuts 100,000 reads a second to about 100 backend reads. The numbers are illustrative.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">System Design Nuggets</span><a class="go" href="https://designgurus.substack.com/p/10-reasons-your-distributed-system" target="_blank" rel="noopener">Read</a></div><h3>A write can be acknowledged and then vanish with no error; the gap is between acknowledged and durable</h3><p>Illustrations: four seconds of replication lag cost several thousand committed orders on failover, and a 500-message batch with auto-commit left about 250 notifications unsent. The guide lists 10 mechanisms and recommends reconciliation and canary writes. These are illustrative stories, not measured data.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Neo Kim</span><span class="tag paywall">Teaser</span><a class="go" href="https://newsletter.systemdesign.one/p/how-to-build-ai-coding-assistant" target="_blank" rel="noopener">Read</a></div><h3>An AI code assistant is three systems with three different constraints</h3><p>Autocomplete is latency-bound, chat is knowledge-bound and agent mode is trust-bound. It cites Sourcegraph's Cody cutting p75 single-line latency from 1.8 s to under 900 ms. Most of the rest is a paid teaser.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Neo Kim</span><span class="tag promo">Sponsored</span><a class="go" href="https://newsletter.systemdesign.one/p/microservices-scenario-based-interview-questions" target="_blank" rel="noopener">Read</a></div><h3>Fourteen microservice interview scenarios, each with its failure mode named</h3><p>Covers async messaging, retries with jitter, bulkheads and two-phase commit. Its useful number: a call chain A to B to C with three retries each turns one request into nine calls to C. Mostly interview preparation.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+</section>
+<section id="business"><div class="sechead"><h2>Product, founders &amp; business</h2><span class="count">12 items</span></div><p class="secnote">Pricing, growth benchmarks and the financing environment.</p>
+
+<article class="item"><div><div class="meta"><span class="src">The Founders Corner</span><a class="go" href="https://www.the-founders-corner.com/p/nvidia-brings-back-jensen-huang-fcc" target="_blank" rel="noopener">Read</a></div><h3>AI took 82.7% of US venture dollars through Q3 2026, while the AI selloff hit public markets</h3><p>The S&amp;P 500 closed Nov 20 down 11.6% from its Oct 6 record, Nvidia is down 47.5% from its peak, and Anthropic closed 6.4% above its $83 IPO price. Carta's median seed post-money rose to $24M from $18M. Figures are from a multi-source roundup.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The VC Corner (Tom Wehmeier interview)</span><span class="tag promo">Promo</span><a class="go" href="https://www.thevccorner.com/p/european-tech-atomico-interview" target="_blank" rel="noopener">Read</a></div><h3>Europe's founder count is up 80% in two years, but pension money is still a rounding error</h3><p>Atomico reports a record 40,000 new tech founders this year, with Europe at 29% of the world's new tech founders. Investment is projected at $81bn, an extrapolation from data through September 30. Pension funds put roughly 0.006% of their assets into VC each year.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The VC Corner</span><span class="tag promo">Promo</span><a class="go" href="https://www.thevccorner.com/p/startup-valuation-trap" target="_blank" rel="noopener">Read</a></div><h3>Founders who price rounds off recently funded competitors are anchoring on survivorship bias</h3><p>Carta's median seed post-money reached $24M at end-2025, up from $18M a year earlier. Yet only about 4% of seed companies now graduate to a Series A, down from more than 20% a few years ago, per Iregbulem's analysis.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The Founders Corner</span><span class="tag promo">Promo</span><a class="go" href="https://www.the-founders-corner.com/p/the-series-a-number-nobody-publishes" target="_blank" rel="noopener">Read</a></div><h3>The Series A revenue bar that gets published is set by outliers</h3><p>Of 72 US Series A rounds from March to June 2026, only eight disclosed any revenue. Across 27 rounds with public revenue, AI-native companies raised a median 2.1x revenue, against 1.15x for everyone else. Antler puts European seed-to-Series A conversion at 9.3% for 2023.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Founders, The VC Corner (a16z)</span><a class="go" href="https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents" target="_blank" rel="noopener">Read</a></div><h3>AI shopping agents picked the more trusted seller, and better return policies won 86% of equal-price matchups</h3><p>Across 11,307 agent runs, guest checkout let agents reach the end of the form in 81% of runs, and checkouts that forced signup stopped them. The study was run with a16z and The Prompting Company.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Founders</span><a class="go" href="https://www.saastr.com/the-bar-to-get-funded-is-far-higher-than-most-founders-realize-900-median-growth-under-10m-115-at-100m-and-655k-in-revenue-per-employee/" target="_blank" rel="noopener">Read</a></div><h3>Fundraising bar is much higher: sub-$10M AI companies show about 900% median growth</h3><p>Companies at $100M or more show 115% median growth, and revenue per employee is $655K. Tripling $3M to $9M ARR no longer earns a term sheet, and about 10% of VCs still back triple-triple-double plans.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Founders (Growth Unhinged)</span><a class="go" href="https://www.growthunhinged.com/p/pass-through-pricing-for-ai" target="_blank" rel="noopener">Read</a></div><h3>Gumloop switched to pass-through AI pricing, reporting Pro trial conversion up 42%</h3><p>Token and compute costs pass through, plus an 8% orchestration fee. Existing contracts stay until renewal.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The AI Corner</span><span class="tag promo">Investor</span><a class="go" href="https://www.the-ai-corner.com/p/why-we-invested-in-roma-yc-f26-ai-agents-todo-list" target="_blank" rel="noopener">Read</a></div><h3>Roma's loop: agents do the work, humans make two approval calls, and a feature shipped the same day</h3><p>Grok Bot read a user email and handed the job to Claude Code. A human approved the plan with one change, 'read-only for now, no write tools at all', and tested staging before approving production. The author's fund invested in Roma, which the post discloses.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The AI Corner</span><span class="tag paywall">Paywall</span><span class="tag promo">Investor</span><a class="go" href="https://www.the-ai-corner.com/p/boat-playbook-ai-agent-computers-3-3m-run-rate" target="_blank" rel="noopener">Read</a></div><h3>Boat rents agent computers about 9 to 13 times below incumbents, and says it hit a $3.3M run rate</h3><p>Boat prices a 4 vCPU, 8 GB machine at $0.036 an hour, against about $242 a month on E2B or Daytona at list price, and reports 2,900 paying customers and 48% gross margin. All figures are founder-reported, and the author is an investor who says so.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The Founders Corner</span><span class="tag promo">Promo</span><a class="go" href="https://www.the-founders-corner.com/p/the-3-number-formula-that-ends-every" target="_blank" rel="noopener">Read</a></div><h3>A shared scoring method ends roadmap arguments, and most ideas should start with low confidence</h3><p>A worked example of six features: bulk import scores 448 under the multiplication, while AI route optimisation scores 54. Cited research: about a third of Microsoft experiments improved the target metric, and Pendo found about 12% of features generated 80% of daily usage across 615 products.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">PostHog (build mode)</span><a class="go" href="https://newsletter.posthog.com/p/user-interviews" target="_blank" rel="noopener">Read</a></div><h3>Stop asking users what they want; ask about past behaviour, estimates and prices</h3><p>The guide argues users describe what they think they want, so ask about the last time they did something, ask for rough numbers, and use a pricing ladder. Example answers ran from '$500 is too much' to '$19 ... a scam'.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Leadership in Tech (Will Larson)</span><span class="tag promo">Digest summary</span><a class="go" href="https://leadershipintech.com/links/23816/2c8b17c2-c8a5-4928-93ea-ce276b049077/email" target="_blank" rel="noopener">Read</a></div><h3>The Explorer Pattern: build a working solution first, then sync with other teams</h3><p>AI makes code cheap to write and rework, so coordinating across teams before building is now the bottleneck. A small group builds a full working solution, syncs afterward and keeps changes narrow.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+</section>
+<section id="design"><div class="sechead"><h2>Design</h2><span class="count">4 items</span></div><p class="secnote">Design handoff, platform rules and what user research says about AI output.</p>
+
+<article class="item"><div><div class="meta"><span class="src">TLDR Design (NN/g)</span><a class="go" href="https://www.nngroup.com/articles/raw-data-vs-synthesized-data/" target="_blank" rel="noopener">Read</a></div><h3>AI designs met 77.9% of scorecard criteria from synthesised findings, against 69.5% from raw comments</h3><p>The 8.4-point gap comes from a small sample, and the raw comments describe problems but rarely say what to build. Treat it as a directional result.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Design (Digital Trends)</span><a class="go" href="https://www.digitaltrends.com/phones/google-play-will-require-foldable-ready-apps-starting-in-april-2027/" target="_blank" rel="noopener">Read</a></div><h3>Google Play will require foldable-ready apps from April 2027</h3><p>Apps must fill the screen without letterboxing, keep activity on fold or rotate, and support multi-window. Noncompliant apps may lose update rights.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Design (UX News)</span><a class="go" href="https://ux-news.com/figma-agent-dev-mode-design-handoff/" target="_blank" rel="noopener">Read</a></div><h3>Figma's agent in Dev Mode answers design questions and prepares code snippets</h3><p>Dev seats can chat without edits, and Full seats can request edits. It is unavailable on the Starter plan and uses AI credits.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">TLDR Design (Marie Claire Dean)</span><a class="go" href="https://marieclairedean.substack.com/p/design-tools-just-got-personal" target="_blank" rel="noopener">Read</a></div><h3>59% of 1,478 UX respondents built their own AI tool in the past six months</h3><p>Of 1,478 respondents, 59% built a tool with AI in the previous six months. Survey figure as reported in the email.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+</section>
+<section id="personal"><div class="sechead"><h2>Productivity &amp; personal</h2><span class="count">2 items</span></div><p class="secnote">Practical privacy and career notes, with the figures the authors report.</p>
+
+<article class="item"><div><div class="meta"><span class="src">Why Try AI</span><span class="tag paywall">Partly paywalled</span><a class="go" href="https://www.whytryai.com/p/chatgpt-temporary-chat" target="_blank" rel="noopener">Read</a></div><h3>ChatGPT temporary chats are not fully private: OpenAI may keep a copy for up to 30 days</h3><p>Closing a temporary chat does not delete it on the spot. Gemini's app says 72 hours, its privacy hub up to two months, and Grok's private chats are stored up to 30 days. These are vendor figures, not verified.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">The AI Corner</span><span class="tag paywall">Paywall</span><span class="tag promo">Promo</span><a class="go" href="https://www.the-ai-corner.com/p/delete-yourself-from-data-brokers-ai-agent-2026" target="_blank" rel="noopener">Read</a></div><h3>Remove your data from people-search sites: free opt-outs beat paid services in the first pass</h3><p>Consumer Reports found manual opt-outs removed 70% of listings within a week, while seven paid services removed 35% of 332 listings after four months. California's DROP takes about ten minutes, and paid services cost $20 to $250 a year.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+</section>
+<section id="pointer"><div class="sechead"><h2>Pointer, issues 771 and 772</h2><span class="count">14 items</span></div><p class="secnote">Every article from both issues, one line each. Sponsored items (Shopify, Unblocked, IcePanel) were left out.</p>
+
+<article class="item"><div><div class="meta"><span class="src">Pointer #772</span><a class="go" href="https://sharif.io/curiosity?aid=reclN5wOVYaM59m2E" target="_blank" rel="noopener">Read</a></div><h3>Take Your Curiosity Seriously</h3><p>Sharif Shameem: indulge curiosity in projects with no clear payoff, because it draws you to ideas you cannot yet reason through.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #772</span><a class="go" href="https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did?aid=recjir1xENGknNi12" target="_blank" rel="noopener">Read</a></div><h3>You Don't Get Paid For What You Did, But For What You're Going To Do</h3><p>Kent Beck: pay follows expected future value, not past output, which he admits may be wrong but is worth testing.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #772</span><a class="go" href="https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html?aid=recCdjeEI3POobnqD" target="_blank" rel="noopener">Read</a></div><h3>Tech Predictions For 2027 And Beyond</h3><p>Werner Vogels: a techno-optimist's list of predictions, with a reality check on bad actors and geopolitics.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #772</span><a class="go" href="https://lethain.com/explorer-pattern/?aid=recIx6yDBuXJJnkps" target="_blank" rel="noopener">Read</a></div><h3>The Explorer Pattern For Product Invention And Development</h3><p>Will Larson: build a functional implementation that minimises cross-team impact, then reconcile with other teams, accepting rework.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #772</span><a class="go" href="https://veszelovszki.com/a/tpe/?aid=recV0oiQfVHZP3cqP" target="_blank" rel="noopener">Read</a></div><h3>I'm A 100x Engineer Now</h3><p>David Veszelovszki: after 30 years of coding, AI helped with decisions and research, and he owns the decisions it prepares.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #772</span><a class="go" href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models?aid=recAJYP0ZNoa2fPQE" target="_blank" rel="noopener">Read</a></div><h3>How To Be More Ambitious: A Tutorial For Humans With Models</h3><p>Felix Rieseberg: ambition in four types, Speed, Altitude, Depth and Range.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #772</span><a class="go" href="https://alifeengineered.substack.com/p/why-high-achievers-always-have-impostor-9b1?aid=recHht1eNGvHpIr2J" target="_blank" rel="noopener">Read</a></div><h3>Why High Achievers Always Have Impostor Syndrome</h3><p>Steve Huynh: most colleagues who confide in him feel like impostors, which he estimates at around 90% of the time.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #771</span><a class="go" href="https://news.theuncommonexecutive.com/p/how-to-set-boundaries-when-everything?aid=recfaPZdX2UlhWXLE" target="_blank" rel="noopener">Read</a></div><h3>How to Set And Protect Your Boundaries At Work</h3><p>Yue Zhao: three common reasons people fail to protect their boundaries in high-pressure environments.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #771</span><a class="go" href="https://andiroberts.com/leadership-questions/organisational-change-going-off-track?aid=reckbsEaqYa1v0SnF" target="_blank" rel="noopener">Read</a></div><h3>How Can I Spot The Early Signs That A Change Is Going Off Track?</h3><p>Andi Roberts: watch for unexpected behaviour, repeated exceptions, workarounds and positive surprises before deciding whether to intervene.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #771</span><a class="go" href="https://www.approachwithalacrity.com/p/how-do-you-become-known-as-a-good?aid=rec5vtn8Dl0Ppkm1f" target="_blank" rel="noopener">Read</a></div><h3>How Do You Become Known As A Good Engineer?</h3><p>Leila Clark: hiring managers see the same AI-generated applications, so candidates who show real effort stand out.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #771</span><a class="go" href="https://lethain.com/passing-100-prs-in-a-week/?aid=rece54DquUmAbA62t" target="_blank" rel="noopener">Read</a></div><h3>Shipping 100+ PRs To Production In A Week</h3><p>Will Larson: how a six-year-old fintech company retrofitted its approach to ship more than 100 PRs in a week.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #771</span><a class="go" href="https://martinfowler.com/articles/deterministic-simulation-testing.html?aid=recV4hl1rs2jYACjJ" target="_blank" rel="noopener">Read</a></div><h3>Deterministic Simulation Testing</h3><p>Unmesh Joshi: replace real clocks, networks and storage with simulated components so every distributed-system failure is reproducible.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #771</span><a class="go" href="https://www.workingsoftware.dev/the-ultimate-list-of-software-architecture-books/?aid=rectNOwvmjKZL0R9w" target="_blank" rel="noopener">Read</a></div><h3>The Ultimate List Of Best Software Architecture Books (2027)</h3><p>Patrick Roos: a list of architecture books to read in 2027, plus what is coming.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+<article class="item"><div><div class="meta"><span class="src">Pointer #771</span><a class="go" href="https://www.dbreunig.com/2026/05/04/10-lessons-for-agentic-coding.html?aid=recVibEyLi6cC3FY9" target="_blank" rel="noopener">Read</a></div><h3>10 Lessons For Agentic Coding</h3><p>Drew Breunig: a running list of durable guidance for any coding agent, not tied to one tool.</p></div><input class="tick" type="checkbox" aria-label="Mark read" hidden></article>
+</section>
+<section id="hits"><div class="sechead"><h2>Quick hits</h2><span class="count">11 lines</span></div><p class="secnote">One line each, for stories that came with a number or a name worth keeping.</p>
+
+<ul class="hits"><li><b>Rackspace will shut down Spot Kubernetes on December 8 after a breach</b>. Customers should treat API tokens, kubeconfigs and Kubernetes Secrets as potentially compromised and migrate before the deadline. <a class="go" href="https://links.tldrnewsletter.com/5ZbkwI" target="_blank" rel="noopener">Read</a></li><li><b>CrowdStrike agrees to buy Zscaler for $43.9B, all in stock</b>. Combines endpoint, zero-trust networking, cloud security and threat intelligence. <a class="go" href="https://therecord.media/crowdstrike-zscaler" target="_blank" rel="noopener">Read</a></li><li><b>Amazon buys Decart's optimisation stack, team and researchers for $7.5B</b>. The deal is part of Amazon's preparation to sell Trainium chips. <a class="go" href="https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/" target="_blank" rel="noopener">Read</a></li><li><b>Nvidia pauses server shipments to Southeast Asia</b>. Partners including Dell and Super Micro were told to pause shipments to Malaysia, Singapore, Thailand and Indonesia while Nvidia checks compliance with US export rules. <a class="go" href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" target="_blank" rel="noopener">Read</a></li><li><b>jQuery 4.1 is out, and 3.8 is the last planned 3.x feature release</b>. Only 16% of State of JS 2025 respondents use jQuery regularly, yet it runs on about 63% of sites. <a class="go" href="https://blog.jquery.com/2026/11/17/jquery-4-1-0-and-3-8-0-released-passing-the-torch/" target="_blank" rel="noopener">Read</a></li><li><b>The median mobile page added only 7KB of JavaScript over the past year</b>. A post citing HTTP Archive data says page-weight growth is levelling off. <a class="go" href="https://www.iron-out.io/blog/has-the-web-stopped-getting-heavier/" target="_blank" rel="noopener">Read</a></li><li><b>Kubernetes 1.38 sneak peek</b>. Kubelets will get the cgroup driver through CRI by default, and kubectl WebSocket opt-out variables are removed. <a class="go" href="https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/" target="_blank" rel="noopener">Read</a></li><li><b>Tidal will remove tracks it considers fully AI-generated from December 9</b>. Also in the same roundup: Anthropic's 'Install as app' for artifacts, and Cognition's SWE-2.1. <a class="go" href="https://www.whytryai.com/p/sunday-rundown-167-strong-coding" target="_blank" rel="noopener">Read</a></li><li><b>Microsoft declares a code red after a 24-hour 365 outage</b>. It targets worldwide recovery within one hour for future incidents, covering traffic isolation, patch deployment and diagnostics. <a class="go" href="https://links.tldrnewsletter.com/pJz7F7" target="_blank" rel="noopener">Read</a></li><li><b>Ladybird browser reaches alpha on macOS and Linux</b>. WebDriver testable; some sites break and it may crash. <a class="go" href="https://ladybird.org/posts/alpha/" target="_blank" rel="noopener">Read</a></li><li><b>Workday completes its acquisition of C1.ai</b>. Extends Workday into identity governance for employees and AI agents. <a class="go" href="https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html" target="_blank" rel="noopener">Read</a></li></ul>
+</section>
+<section id="skip"><div class="sechead"><h2>Safe to skip</h2><span class="count">16 groups</span></div><p class="secnote">What each skipped sender actually sent, so you don’t have to open it.</p>
+
+<div class="skipbox"><ul><li><span class="who">Meng Li, AI Disruption: thread alerts</span><span>Notifications for "New thread from Meng Li" that repeat a post subtitle and a discussion question. Nothing beyond the posts above.</span></li><li><span class="who">Meng Li, AI Disruption: paywalled previews</span><span>Walmart vs Amazon (one figure: 23% US e-commerce growth), AI infrastructure cash flow (no numbers), the Claude Code LSP guide, the data-switches piece and Code Mode. Visible text is too short to support more.</span></li><li><span class="who">ChatGPT for All (Substack)</span><span>Teasers and promotions: a 300+ AI agents repo guide, a 24/7 Grok Bot team, a 90-day AI roadmap, creator-business and cybersecurity-career pieces, plus Black Friday annual-plan offers.</span></li><li><span class="who">Black Babes Abroad</span><span>Live-stream notices and replay recaps that upsell paid programmes.</span></li><li><span class="who">Substack notices</span><span>Live-video start notices for several writers and a Notes digest. No article content.</span></li><li><span class="who">Black Friday promotions</span><span>Refactoring (40% off), Refactoring English (25% off), Big Technology, Milan Milanović (40% off his book), Engineering Leadership (35% off), State of AI (50% off), Taha Hussain (up to 80% off), SwissCareer and Productive Muslim.</span></li><li><span class="who">Tiago Forte</span><span>Annual Review 2027 invitations and reminders. The same programme is pitched in each email; the essay content is promotional.</span></li><li><span class="who">The Productive Muslim Co.</span><span>Book-writing cohort and webinar promotions, built on one client story.</span></li><li><span class="who">Starter Story (Pat Walls)</span><span>Founder anecdotes with self-reported revenue, followed by a paid database plug.</span></li><li><span class="who">Spark Team and login alert</span><span>Marketing addressed to the Yahoo address, and a Spark sign-in notice. Neither needs action.</span></li><li><span class="who">Medium Weekly Digest</span><span>Article titles and subtitles only; no bodies.</span></li><li><span class="who">Remote Jobs and You, LaraJobs, SwissCareer</span><span>Job listings only.</span></li><li><span class="who">Neo Kim</span><span>A "44 mistakes" interview list with no data, and a Black Friday course pitch.</span></li><li><span class="who">System Design Nuggets (Black Friday)</span><span>Course guide with 70% off. Promotional only.</span></li><li><span class="who">The VC Corner (153 operator investors)</span><span>Paid database pitch; the four checks are teaser copy.</span></li><li><span class="who">Latent Space (How Clay Builds GTM Agents)</span><span>Not summarised. The body came back empty on three reads.</span></li></ul></div>
+</section>
+
+  </main>
+
+  <footer class="colophon">Compiled from 174 messages in newsletter@msar.me, 23–30 November 2026. Bodies were read in full by parallel passes. One message (Latent Space, 26 Nov) returned an empty body on three reads and is not summarised. Figures follow the emails; where an item is a newsletter’s own arithmetic, a vendor claim or a secondhand summary, it says so. Ticks are stored in this browser only. Next edition: Monday, 8:00 AM.</footer>
+
+</div>
+
+
+<button class="totop" id="toTop" type="button" aria-label="Scroll to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+
+<script>
+(function(){var a=[].slice.call(document.querySelectorAll('.mnav a'));if(!a.length||!('IntersectionObserver' in window))return;
+var m=a.map(function(x){return document.querySelector(x.getAttribute('href'));});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var i=m.indexOf(e.target);if(i<0)return;a.forEach(function(x){x.classList.remove('on');});a[i].classList.add('on');var nv=a[i].parentNode;nv.scrollLeft=a[i].offsetLeft-(nv.clientWidth-a[i].offsetWidth)/2;});},{rootMargin:'-10% 0px -75% 0px'});
+m.forEach(function(s){if(s)io.observe(s);});})();
+</script>
+<script>
+(function(){
+  var KEY='inbox-signal-2026-11-30-v1';
+  var ticks=[].slice.call(document.querySelectorAll('.tick'));
+  ticks.forEach(function(t,i){ t.removeAttribute('hidden'); t.dataset.idx=i; });
+
+  var state={};
+  try{ state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ state={}; }
+
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(state)); }catch(e){} }
+
+  var bar=document.getElementById('progBar');
+  var txt=document.getElementById('progText');
+  function paint(){
+    var n=ticks.filter(function(t){return t.checked;}).length;
+    if(txt) txt.textContent=n+' of '+ticks.length+' read';
+    if(bar) bar.style.width=(ticks.length? (n/ticks.length*100):0)+'%';
+  }
+
+  ticks.forEach(function(t){
+    if(state[t.dataset.idx]) t.checked=true;
+    t.addEventListener('change',function(){
+      if(t.checked){ state[t.dataset.idx]=1; } else { delete state[t.dataset.idx]; }
+      save(); paint();
+    });
+  });
+  paint();
+
+  var reset=document.getElementById('resetBtn');
+  if(reset) reset.addEventListener('click',function(){
+    ticks.forEach(function(t){t.checked=false;});
+    state={}; save(); paint();
+  });
+
+  // scroll spy
+  var links=[].slice.call(document.querySelectorAll('.rail a'));
+  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        var i=secs.indexOf(en.target);
+        if(i<0) return;
+        links.forEach(function(l){ l.classList.remove('on'); });
+        links[i].classList.add('on');
+      });
+    },{rootMargin:'-10% 0px -75% 0px',threshold:0});
+    secs.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  // scroll-to-top FAB (works when the page scrolls itself or when an iframe is auto-sized and the parent scrolls)
+  var toTop=document.getElementById('toTop'), top=document.querySelector('.masthead');
+  function goto(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ window.scrollTo(0,0); } }
+  if(toTop && top){
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){
+        es.forEach(function(e){ toTop.classList.toggle('show',!e.isIntersecting); });
+      },{threshold:0}).observe(top);
+    } else {
+      window.addEventListener('scroll',function(){ toTop.classList.toggle('show',window.scrollY>420); },{passive:true});
+    }
+    toTop.addEventListener('click',function(){ goto(top); });
+  }
+  // in-page navigation via scrollIntoView so it also works inside iframes
+  [].slice.call(document.querySelectorAll('.rail a, .mnav a')).forEach(function(a){
+    a.addEventListener('click',function(ev){
+      var t=document.querySelector(a.getAttribute('href'));
+      if(t){ ev.preventDefault(); goto(t); }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

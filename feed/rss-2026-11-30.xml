@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Inbox Signal — Week of 23–30 Nov 2026</title>
+    <link>Inbox-Signal-2026-11-30.html</link>
+    <description>Linked items from the newsletter inbox for the week of 23–30 November 2026.</description>
+    <language>en</language>
+    <pubDate>Mon, 30 Nov 2026 11:34:21 +0600</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:34:21 +0600</lastBuildDate>
+    <item>
+      <title>Anthropic rewrote its Claude API from Python to Rust in about five months, shipping generated code after light review</title>
+      <link>https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in</link>
+      <description>Platform lead Katelyn Lesse says a few engineers took a few months.</description>
+      <source>The Pragmatic Engineer</source>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in</guid>
+      <pubDate>Wed, 25 Nov 2026 23:31:32 +0600</pubDate>
+    </item>
+    <item>
+      <title>One EM's year: his team went from two reviewers per change to none, and output rose sharply</title>
+      <link>https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge</link>
+      <description>Anton Zaides at HoneyBook says his team dropped from two people reviewing each change to nobody, which produced duplicated, buggy code, and a 10,000-line designer PR with dummy data got through.</description>
+      <source>The Pragmatic Engineer (deep dives)</source>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge</guid>
+      <pubDate>Wed, 25 Nov 2026 01:16:39 +0600</pubDate>
+    </item>
+    <item>
+      <title>Agent-written PRs wait about five times longer for review, so measure cost per effective change</title>
+      <link>https://substack.com/redirect/a035b54a-31d5-457a-888d-169541e4cb2b?j=eyJ1IjoiMm8ycnRvIn0.EnbnAdwZWwzkmjNHCkgS2E6NcOv9pcYapyFV2yIOPpk</link>
+      <description>LinearB's benchmarks show agent-written PRs waiting 17.6 hours for a first review, against 3.4 hours for human PRs.</description>
+      <source>Dev Interrupted</source>
+      <guid isPermaLink="true">https://substack.com/redirect/a035b54a-31d5-457a-888d-169541e4cb2b?j=eyJ1IjoiMm8ycnRvIn0.EnbnAdwZWwzkmjNHCkgS2E6NcOv9pcYapyFV2yIOPpk</guid>
+      <pubDate>Tue, 24 Nov 2026 23:42:48 +0600</pubDate>
+    </item>
+    <item>
+      <title>Forward-deployed engineers are becoming the main route to enterprise AI, and margin discipline decides whether they build a moat or a services firm</title>
+      <link>https://www.the-ai-corner.com/p/forward-deployed-engineer-math-ai-startups</link>
+      <description>Four companies committed more than $7.6B to deployment efforts in 2026.</description>
+      <source>The AI Corner</source>
+      <guid isPermaLink="true">https://www.the-ai-corner.com/p/forward-deployed-engineer-math-ai-startups</guid>
+      <pubDate>Tue, 24 Nov 2026 21:14:54 +0600</pubDate>
+    </item>
+    <item>
+      <title>Review AI features on their 20 worst outputs and their failure behaviour, not on the demo</title>
+      <link>https://marily.substack.com/p/your-ai-feature-demo-looks-cool-should</link>
+      <description>A demo shows the happy path, so Nika proposes a 55-minute go/no-go review built around the worst outputs, failure patterns and the product's reaction.</description>
+      <source>Marily Nika (AI Product Academy)</source>
+      <guid isPermaLink="true">https://marily.substack.com/p/your-ai-feature-demo-looks-cool-should</guid>
+      <pubDate>Tue, 24 Nov 2026 01:12:09 +0600</pubDate>
+    </item>
+    <item>
+      <title>Anthropic's study of 58 companies finds AI gains come from redesigned workflows, and two-thirds reduced hiring [Anthropic]</title>
+      <link>https://www.anthropic.com/research/working-with-ai</link>
+      <description>Anthropic interviewed 66 people across 58 companies.</description>
+      <source>Anthropic research, via Nextool AI</source>
+      <guid isPermaLink="true">https://www.anthropic.com/research/working-with-ai</guid>
+      <pubDate>Wed, 25 Nov 2026 23:04:14 +0600</pubDate>
+    </item>
+    <item>
+      <title>Anthropic's study of 58 companies finds AI gains come from redesigned workflows, and two-thirds reduced hiring [Nextool]</title>
+      <link>https://newsletter.nextool.ai/p/anthropic-reveals-why-simply-adopting-ai-isn-t-enough</link>
+      <description>Anthropic interviewed 66 people across 58 companies.</description>
+      <source>Anthropic research, via Nextool AI</source>
+      <guid isPermaLink="true">https://newsletter.nextool.ai/p/anthropic-reveals-why-simply-adopting-ai-isn-t-enough</guid>
+      <pubDate>Wed, 25 Nov 2026 23:04:14 +0600</pubDate>
+    </item>
+    <item>
+      <title>Nvidia agrees to buy Hugging Face for $12.93B, months after HF turned down $500M from Nvidia</title>
+      <link>https://www.the-ai-corner.com/p/hugging-face-founders-nvidia-deal</link>
+      <description>Late 2025 Nvidia reportedly offered $500M at a $7B valuation, which HF declined because it did not want a dominant investor.</description>
+      <source>The AI Corner</source>
+      <guid isPermaLink="true">https://www.the-ai-corner.com/p/hugging-face-founders-nvidia-deal</guid>
+      <pubDate>Mon, 23 Nov 2026 22:11:07 +0600</pubDate>
+    </item>
+    <item>
+      <title>Nvidia removed Jensen Huang as CEO and reinstated him within 11 days, and the stock swung about $954B [Read]</title>
+      <link>https://aidisruption.ai/p/nvidia-after-jensen-huang-wall-street</link>
+      <description>As reported in the newsletters, the stepdown was announced on Nov 12, the same period when Q3 FY2027 revenue of $115.8B (up 103%) was reported.</description>
+      <source>Meng Li, AI Disruption; Rohit</source>
+      <guid isPermaLink="true">https://aidisruption.ai/p/nvidia-after-jensen-huang-wall-street</guid>
+      <pubDate>Mon, 23 Nov 2026 18:48:58 +0600</pubDate>
+    </item>
+    <item>
+      <title>Nvidia removed Jensen Huang as CEO and reinstated him within 11 days, and the stock swung about $954B [Nvidia]</title>
+      <link>https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director</link>
+      <description>As reported in the newsletters, the stepdown was announced on Nov 12, the same period when Q3 FY2027 revenue of $115.8B (up 103%) was reported.</description>
+      <source>Meng Li, AI Disruption; Rohit</source>
+      <guid isPermaLink="true">https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director</guid>
+      <pubDate>Mon, 23 Nov 2026 18:48:58 +0600</pubDate>
+    </item>
+    <item>
+      <title>Anthropic fell 12.6% below its $83 IPO price on Nov 24, raising the profit question for model companies</title>
+      <link>https://aidisruption.ai/p/anthropic-below-ipo-price-ai-model</link>
+      <description>Anthropic closed at $76.60 on Nov 24, below its $83 offering price.</description>
+      <source>Meng Li, AI Disruption</source>
+      <guid isPermaLink="true">https://aidisruption.ai/p/anthropic-below-ipo-price-ai-model</guid>
+      <pubDate>Thu, 26 Nov 2026 18:31:50 +0600</pubDate>
+    </item>
+    <item>
+      <title>An Anthropic mathematician reports a Lean-checked Riemann Hypothesis proof, and the Lean community says it compiles [Read]</title>
+      <link>https://leanprover-community.github.io/blog/posts/riemann-hypothesis/</link>
+      <description>Levent Alpöge released a Lean library of about 17 million lines on Nov 20.</description>
+      <source>TLDR AI, Tanya (Agentic Engineering), The Batch</source>
+      <guid isPermaLink="true">https://leanprover-community.github.io/blog/posts/riemann-hypothesis/</guid>
+      <pubDate>Mon, 23 Nov 2026 18:04:37 +0600</pubDate>
+    </item>
+    <item>
+      <title>An Anthropic mathematician reports a Lean-checked Riemann Hypothesis proof, and the Lean community says it compiles [WSJ]</title>
+      <link>https://www.wsj.com/tech/ai/riemann-hypothesis-anthropic-math-levent-alpoge-75351bcb</link>
+      <description>Levent Alpöge released a Lean library of about 17 million lines on Nov 20.</description>
+      <source>TLDR AI, Tanya (Agentic Engineering), The Batch</source>
+      <guid isPermaLink="true">https://www.wsj.com/tech/ai/riemann-hypothesis-anthropic-math-levent-alpoge-75351bcb</guid>
+      <pubDate>Mon, 23 Nov 2026 18:04:37 +0600</pubDate>
+    </item>
+    <item>
+      <title>Microsoft says the ARTEX pentest framework can give attackers privileged access in minutes</title>
+      <link>https://newsletter.nextool.ai/p/microsoft-warns-of-a-new-era-of-automated-cyberattacks</link>
+      <description>Microsoft Threat Intelligence found widespread abuse of ARTEX, an AI penetration-testing framework in which several agents plan, execute and verify attacks, and attackers can switch models.</description>
+      <source>Nextool AI</source>
+      <guid isPermaLink="true">https://newsletter.nextool.ai/p/microsoft-warns-of-a-new-era-of-automated-cyberattacks</guid>
+      <pubDate>Thu, 26 Nov 2026 23:04:25 +0600</pubDate>
+    </item>
+    <item>
+      <title>Character.AI's bankrupt estate plans to auction chat histories from 21 million US accounts</title>
+      <link>https://newsletter.nextool.ai/p/microsoft-warns-of-a-new-era-of-automated-cyberattacks</link>
+      <description>The proposed sale includes chat histories from 21 million US accounts, more than 2.1 million of them minors, plus IP addresses.</description>
+      <source>Nextool AI</source>
+      <guid isPermaLink="true">https://newsletter.nextool.ai/p/microsoft-warns-of-a-new-era-of-automated-cyberattacks</guid>
+      <pubDate>Thu, 26 Nov 2026 23:04:25 +0600</pubDate>
+    </item>
+    <item>
+      <title>Physical-AI funding reached $54B by September 2026, more than all of 2025's $24B</title>
+      <link>https://aidisruption.ai/p/physical-ai-winner-undecided-global</link>
+      <description>The newsletter cites a Deutsche Bank report published in September.</description>
+      <source>Meng Li, AI Disruption (citing Deutsche Bank)</source>
+      <guid isPermaLink="true">https://aidisruption.ai/p/physical-ai-winner-undecided-global</guid>
+      <pubDate>Wed, 25 Nov 2026 19:15:03 +0600</pubDate>
+    </item>
+    <item>
+      <title>Self-pruning transformers cut inference FLOPs by 8 to 34%, and MemOnce cuts the memory state cache by 1,313x</title>
+      <link>https://stateai.substack.com/p/self-pruning-transformers-memonce-memory-cache</link>
+      <description>Model Carving trains transformers to drop their own components while reaching lower validation loss than full-depth baselines trained with up to 1.7x more compute.</description>
+      <source>State of AI</source>
+      <guid isPermaLink="true">https://stateai.substack.com/p/self-pruning-transformers-memonce-memory-cache</guid>
+      <pubDate>Tue, 24 Nov 2026 01:54:11 +0600</pubDate>
+    </item>
+    <item>
+      <title>Swarms do not yet beat a single agent at equal token budgets; the earlier swarm premium looks like stale single agents</title>
+      <link>https://www.paradigm3.org/research/swarms</link>
+      <description>Swarm configurations finish faster but less efficiently than single agents at equal token budgets, and quality degrades as swarms grow.</description>
+      <source>TLDR AI, TLDR Dev</source>
+      <guid isPermaLink="true">https://www.paradigm3.org/research/swarms</guid>
+      <pubDate>Wed, 25 Nov 2026 21:12:04 +0600</pubDate>
+    </item>
+    <item>
+      <title>Nadella argues trailing the frontier by 3 to 6 months is a sound strategy at 5 to 20% of the compute</title>
+      <link>https://www.the-ai-corner.com/p/satya-nadella-ai-interview-takeaways</link>
+      <description>In a secondhand summary of a 31-minute interview, Nadella says a lag of 3 to 6 months at 5%, 10% or 20% of the same compute is a good place to be.</description>
+      <source>The AI Corner (Sorkin interview with Satya Nadella)</source>
+      <guid isPermaLink="true">https://www.the-ai-corner.com/p/satya-nadella-ai-interview-takeaways</guid>
+      <pubDate>Mon, 30 Nov 2026 02:48:03 +0600</pubDate>
+    </item>
+    <item>
+      <title>Stripe's coding agents open more than 1,000 PRs a week, all AI-written and human-reviewed</title>
+      <link>https://newsletter.eng-leadership.com/p/how-stripe-openai-and-spotify-build</link>
+      <description>Stripe's Minions take a task and open a PR autonomously, with mandatory human review.</description>
+      <source>Engineering Leadership (Gregor Ojstersek)</source>
+      <guid isPermaLink="true">https://newsletter.eng-leadership.com/p/how-stripe-openai-and-spotify-build</guid>
+      <pubDate>Thu, 26 Nov 2026 23:16:40 +0600</pubDate>
+    </item>
+    <item>
+      <title>Leaders need a range of styles, and most over-rely on one or two</title>
+      <link>https://newsletter.eng-leadership.com/p/how-to-expand-your-leadership-range</link>
+      <description>Citing Daniel Goleman's HBR research on six leadership styles, the authors say leaders who could draw on four or more built the best climate and results.</description>
+      <source>Engineering Leadership (Gregor Ojstersek, Jean Hsu)</source>
+      <guid isPermaLink="true">https://newsletter.eng-leadership.com/p/how-to-expand-your-leadership-range</guid>
+      <pubDate>Sun, 29 Nov 2026 19:59:43 +0600</pubDate>
+    </item>
+    <item>
+      <title>Reorganisations cost more than they look: changing team membership can cost about twelve weeks of productivity</title>
+      <link>https://leadershipintech.com/links/23811/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</link>
+      <description>Employees faced 10 planned enterprise changes in 2022, against 2 in 2016, while willingness to support them nearly halved.</description>
+      <source>Leadership in Tech (Mike Fisher)</source>
+      <guid isPermaLink="true">https://leadershipintech.com/links/23811/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</guid>
+      <pubDate>Thu, 26 Nov 2026 13:07:24 +0600</pubDate>
+    </item>
+    <item>
+      <title>Ask someone two levels down to explain your strategy back to you, then listen to what got lost</title>
+      <link>https://leadershipintech.com/links/23842/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</link>
+      <description>Fisher uses the Lord Raglan charge to show how a message loses meaning at each handoff.</description>
+      <source>Leadership in Tech (Mike Fisher)</source>
+      <guid isPermaLink="true">https://leadershipintech.com/links/23842/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</guid>
+      <pubDate>Mon, 30 Nov 2026 01:07:25 +0600</pubDate>
+    </item>
+    <item>
+      <title>Most managers were promoted for a work style their teams cannot copy</title>
+      <link>https://warikoo.substack.com/p/2711-why-are-most-managers-terrible</link>
+      <description>He argues an individual contributor who wins through constant hustle is promoted because the manager sees only the outcome, and the same hidden weakness then costs five people instead of one.</description>
+      <source>Warikoo</source>
+      <guid isPermaLink="true">https://warikoo.substack.com/p/2711-why-are-most-managers-terrible</guid>
+      <pubDate>Fri, 27 Nov 2026 09:30:42 +0600</pubDate>
+    </item>
+    <item>
+      <title>Architects should be communicators, not messengers</title>
+      <link>https://softwarearchitectureguild.substack.com/p/architect-as-communicator</link>
+      <description>The author says architects talk to four audiences (developers, product managers, leaders and operations) about the same system.</description>
+      <source>Software Architecture Guild</source>
+      <guid isPermaLink="true">https://softwarearchitectureguild.substack.com/p/architect-as-communicator</guid>
+      <pubDate>Mon, 23 Nov 2026 12:01:10 +0600</pubDate>
+    </item>
+    <item>
+      <title>Career self-improvement borrows selectively from philosophy and turns workplace struggle into personal failure</title>
+      <link>https://cutlefish.substack.com/p/tbm-453-how-to-get-unstuck-without</link>
+      <description>Cutler argues corporate advice takes a little Stoicism, Buddhism and Christian ethics without the parts about justice, interdependence and challenging injustice, so every workplace tension gets read as a flaw in the self.</description>
+      <source>John Cutler (The Beautiful Mess)</source>
+      <guid isPermaLink="true">https://cutlefish.substack.com/p/tbm-453-how-to-get-unstuck-without</guid>
+      <pubDate>Thu, 26 Nov 2026 12:02:01 +0600</pubDate>
+    </item>
+    <item>
+      <title>Long-held engineering rules may outlive the costs that justified them</title>
+      <link>https://leadershipintech.com/links/23815/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</link>
+      <description>Peer code review, avoiding knowledge silos and deep specialisation exist because of costs that AI tools have cut, so leaders should ask whether the original cost still exists before trusting a gut feeling.</description>
+      <source>Leadership in Tech (Devon C. Estes)</source>
+      <guid isPermaLink="true">https://leadershipintech.com/links/23815/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</guid>
+      <pubDate>Thu, 26 Nov 2026 13:07:24 +0600</pubDate>
+    </item>
+    <item>
+      <title>Dropping AI into a dysfunctional organisation kills good things faster</title>
+      <link>https://hagakure.substack.com/p/notes-from-the-week-282</link>
+      <description>Three short notes: simulating empathy is not creating connection, under pressure people fall back on what they have rehearsed, and injecting AI into a dysfunctional organisation is like taking antibiotics for a viral infection.</description>
+      <source>The Hagakure (Paulo André)</source>
+      <guid isPermaLink="true">https://hagakure.substack.com/p/notes-from-the-week-282</guid>
+      <pubDate>Sun, 29 Nov 2026 18:59:24 +0600</pubDate>
+    </item>
+    <item>
+      <title>AI made shipping the current feature easy, but not setting up the next one</title>
+      <link>https://substack.com/redirect/8cfd60bc-4d73-4555-a884-b608fa2c5110?j=eyJ1IjoiMm8ycnRvIn0.EnbnAdwZWwzkmjNHCkgS2E6NcOv9pcYapyFV2yIOPpk</link>
+      <description>Francisco Trindade argues a messy codebase burns more tokens on every change, so quality now shows up directly in time and money, and engineers must build guardrails once code review breaks down.</description>
+      <source>Refactoring (Luca Rossi)</source>
+      <guid isPermaLink="true">https://substack.com/redirect/8cfd60bc-4d73-4555-a884-b608fa2c5110?j=eyJ1IjoiMm8ycnRvIn0.EnbnAdwZWwzkmjNHCkgS2E6NcOv9pcYapyFV2yIOPpk</guid>
+      <pubDate>Mon, 23 Nov 2026 17:03:10 +0600</pubDate>
+    </item>
+    <item>
+      <title>Anthropic's Claude Ship runs three agents for review, fixes and approval, and repo policy decides what merges</title>
+      <link>https://code.claude.com/docs/en/claude-ship</link>
+      <description>Code Review flags issues, PR Steward pushes fixes, and Claude Approvals checks changes against a team's approval policy.</description>
+      <source>TLDR Dev, TLDR AI, TLDR Founders</source>
+      <guid isPermaLink="true">https://code.claude.com/docs/en/claude-ship</guid>
+      <pubDate>Tue, 24 Nov 2026 18:40:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>A CI check that sends small changes down a lighter review path</title>
+      <link>https://lethain.com/small-changes/</link>
+      <description>Imprint weighs diff size, the author's history in the affected services, and whether automated review flagged high-priority issues.</description>
+      <source>TLDR Dev (Will Larson)</source>
+      <guid isPermaLink="true">https://lethain.com/small-changes/</guid>
+      <pubDate>Tue, 24 Nov 2026 18:40:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>An overnight coding agent rebuilt as an orchestrator produced 137 verified commits in about 24 hours</title>
+      <link>https://jonmagic.com/posts/trying-over-and-over-to-build-a-continuous-software-machine</link>
+      <description>Orchestration moved into code, covering state, retries and independent review.</description>
+      <source>TLDR Dev (jonmagic)</source>
+      <guid isPermaLink="true">https://jonmagic.com/posts/trying-over-and-over-to-build-a-continuous-software-machine</guid>
+      <pubDate>Tue, 24 Nov 2026 18:40:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>A legacy translation of 600,000 lines to Java across 49 Claude Code sessions drifted, with 20 copies of one helper [Read]</title>
+      <link>https://tomassetti.me/legacy-modernization-llms-large-translation-consistency</link>
+      <description>Deterministic generators gave the most uniform code, while independent translations drifted, with 20 implementations of one date-conversion helper.</description>
+      <source>TLDR Dev, TLDR (Tomassetti)</source>
+      <guid isPermaLink="true">https://tomassetti.me/legacy-modernization-llms-large-translation-consistency</guid>
+      <pubDate>Tue, 24 Nov 2026 18:40:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>A legacy translation of 600,000 lines to Java across 49 Claude Code sessions drifted, with 20 copies of one helper [Cost]</title>
+      <link>https://tomassetti.me/legacy-modernization-llms-measured/</link>
+      <description>Deterministic generators gave the most uniform code, while independent translations drifted, with 20 implementations of one date-conversion helper.</description>
+      <source>TLDR Dev, TLDR (Tomassetti)</source>
+      <guid isPermaLink="true">https://tomassetti.me/legacy-modernization-llms-measured/</guid>
+      <pubDate>Tue, 24 Nov 2026 18:40:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>PlanetScale's agent added an index that made a query slower; a hidden 645-item IN list was the cause</title>
+      <link>https://planetscale.com/blog/building-planetscale-with-insights-agent</link>
+      <description>Removing the IN list and filtering in Ruby cut average query time from 28.5 ms to 1.95 ms.</description>
+      <source>TLDR DevOps</source>
+      <guid isPermaLink="true">https://planetscale.com/blog/building-planetscale-with-insights-agent</guid>
+      <pubDate>Mon, 23 Nov 2026 18:46:03 +0600</pubDate>
+    </item>
+    <item>
+      <title>A scheduling bug left Cloudflare DNS changes unpublished for hours while health checks stayed green</title>
+      <link>https://blog.cloudflare.com/probing-dns-at-cloudflare/</link>
+      <description>Flamingo now writes timestamped TXT records and queries authoritative servers and 1.1.1.1 from every data centre, so a stalled publish is visible.</description>
+      <source>TLDR DevOps (Cloudflare)</source>
+      <guid isPermaLink="true">https://blog.cloudflare.com/probing-dns-at-cloudflare/</guid>
+      <pubDate>Wed, 25 Nov 2026 18:44:18 +0600</pubDate>
+    </item>
+    <item>
+      <title>Microsoft's final outage report: a Windows defect went unnoticed for months, then over 80% of gateway servers stopped responding</title>
+      <link>https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656</link>
+      <description>At peak, more than 80% of North American M365 gateway servers were unresponsive.</description>
+      <source>TLDR IT</source>
+      <guid isPermaLink="true">https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656</guid>
+      <pubDate>Tue, 24 Nov 2026 19:48:09 +0600</pubDate>
+    </item>
+    <item>
+      <title>Retire DNS records in the same workflow as the infrastructure, or dangling records get taken over</title>
+      <link>https://www.devopsbulletin.com/p/digest-242-1passwords-backend-breach</link>
+      <description>Intruder took over five US Treasury subdomains for about $3 each, because DNS records still pointed at released AWS Elastic IPs.</description>
+      <source>DevOps Bulletin (Mohamed)</source>
+      <guid isPermaLink="true">https://www.devopsbulletin.com/p/digest-242-1passwords-backend-breach</guid>
+      <pubDate>Fri, 27 Nov 2026 22:15:32 +0600</pubDate>
+    </item>
+    <item>
+      <title>Chainguard moved thousands of daily builds off GitHub Actions; its CVE agents hit 97 to 98% weekly success</title>
+      <link>https://www.chainguard.dev/unchained/dogfooding-checks-and-workspaces-hard-lessons-from-3-000-repos</link>
+      <description>Package bumps auto-merge about 99% of the time across 3,000 repos, according to the vendor's own account.</description>
+      <source>TLDR DevOps (Chainguard)</source>
+      <guid isPermaLink="true">https://www.chainguard.dev/unchained/dogfooding-checks-and-workspaces-hard-lessons-from-3-000-repos</guid>
+      <pubDate>Fri, 27 Nov 2026 18:48:54 +0600</pubDate>
+    </item>
+    <item>
+      <title>Hugging Face ran 1,000 agents for nine days, producing 8,500 merged PRs and a small chatbot</title>
+      <link>https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms</link>
+      <description>The run generated 175,000 messages and built PyBot, a pure Python chatbot that matched SmolLM-360M on everyday conversations in its evaluation.</description>
+      <source>TLDR Dev</source>
+      <guid isPermaLink="true">https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms</guid>
+      <pubDate>Thu, 26 Nov 2026 18:47:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>Autumn moved credit deductions from Redis to a Kafka log, and P99 latency fell from 108 ms to 25 ms</title>
+      <link>https://useautumn.com/blog/moving-credit-deductions-off-redis-and-onto-kafka</link>
+      <description>Autumn gave each customer one balance writer on an ordered Kafka log, with Postgres catching up in batches.</description>
+      <source>TLDR Dev</source>
+      <guid isPermaLink="true">https://useautumn.com/blog/moving-credit-deductions-off-redis-and-onto-kafka</guid>
+      <pubDate>Thu, 26 Nov 2026 18:47:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>Retry transient failures, return semantic ones to the model, and enforce never-twice rules in the database</title>
+      <link>https://refactoring.fm/p/durable-execution-for-agents</link>
+      <description>Luca's split: the runtime retries timeouts and 5xx errors, agents treat unexpected tool output as information, and the database enforces anything that must not happen twice, via a uniqueness constraint or idempotency key.</description>
+      <source>Refactoring (Luca Rossi)</source>
+      <guid isPermaLink="true">https://refactoring.fm/p/durable-execution-for-agents</guid>
+      <pubDate>Wed, 25 Nov 2026 17:04:04 +0600</pubDate>
+    </item>
+    <item>
+      <title>Agents wrote 99% of one engineer's code, and an ETH Zurich study found rules files raised cost by 20%</title>
+      <link>https://newsletter.techworld-with-milan.com/p/agents-write-99-of-my-code-here-is</link>
+      <description>He says agents wrote 99% of his code once hallucinations became rare with Opus 4.5.</description>
+      <source>Dr Milan Milanović</source>
+      <guid isPermaLink="true">https://newsletter.techworld-with-milan.com/p/agents-write-99-of-my-code-here-is</guid>
+      <pubDate>Thu, 26 Nov 2026 22:02:04 +0600</pubDate>
+    </item>
+    <item>
+      <title>AI coding agents pass only about half of key web best-practice checks without guidance</title>
+      <link>https://reactdigest.net/links/23832/d3163abd-cae3-439e-a751-83f451874329/email</link>
+      <description>Philip Walton reports failures on keyboard focus, motion sensitivity and insecure HTML.</description>
+      <source>React Digest</source>
+      <guid isPermaLink="true">https://reactdigest.net/links/23832/d3163abd-cae3-439e-a751-83f451874329/email</guid>
+      <pubDate>Mon, 30 Nov 2026 01:28:28 +0600</pubDate>
+    </item>
+    <item>
+      <title>A declarative schema.sql as the agent-friendly alternative to ORM migrations</title>
+      <link>https://c5e21242.click.convertkit-mail.com/75u5p4vzxqh8h8kz9m3fzhwwol6xnunh02g3/25h2h9u3568voph3h4/aHR0cHM6Ly9yZXlsby5kZXYvYmxvZy9yZXlsby1taWdyYXRl</link>
+      <description>Tyler argues ORM DSLs limit SQL's power and make agents worse, and promotes Reylo Migrate, which models the whole database in one schema.sql with preflight checks on a shadow database.</description>
+      <source>Fireship Bytes</source>
+      <guid isPermaLink="true">https://c5e21242.click.convertkit-mail.com/75u5p4vzxqh8h8kz9m3fzhwwol6xnunh02g3/25h2h9u3568voph3h4/aHR0cHM6Ly9yZXlsby5kZXYvYmxvZy9yZXlsby1taWdyYXRl</guid>
+      <pubDate>Wed, 25 Nov 2026 23:17:50 +0600</pubDate>
+    </item>
+    <item>
+      <title>Each synchronous hop multiplies failure: three 99.9% dependencies give about 99.7% availability</title>
+      <link>https://designgurus.substack.com/p/the-hidden-cost-of-microservices</link>
+      <description>That is roughly 26 hours of downtime a year instead of 8.8.</description>
+      <source>System Design Nuggets</source>
+      <guid isPermaLink="true">https://designgurus.substack.com/p/the-hidden-cost-of-microservices</guid>
+      <pubDate>Thu, 26 Nov 2026 01:39:27 +0600</pubDate>
+    </item>
+    <item>
+      <title>Retry storms: three layers with three retries each can turn one request into 27 calls at the bottom</title>
+      <link>https://designgurus.substack.com/p/the-backend-engineers-on-call-guide</link>
+      <description>Retries at every layer keep a recovered dependency overloaded, a metastable failure.</description>
+      <source>System Design Nuggets</source>
+      <guid isPermaLink="true">https://designgurus.substack.com/p/the-backend-engineers-on-call-guide</guid>
+      <pubDate>Thu, 26 Nov 2026 19:54:39 +0600</pubDate>
+    </item>
+    <item>
+      <title>Event-driven failures are silent, so consumers must be idempotent</title>
+      <link>https://designgurus.substack.com/p/8-event-driven-architecture-patterns</link>
+      <description>Event-driven systems lose, duplicate or reorder messages without crashing, and a consumer can fall six hours behind before anyone notices.</description>
+      <source>System Design Nuggets</source>
+      <guid isPermaLink="true">https://designgurus.substack.com/p/8-event-driven-architecture-patterns</guid>
+      <pubDate>Mon, 23 Nov 2026 12:27:57 +0600</pubDate>
+    </item>
+    <item>
+      <title>Sharding balances keys, not traffic, so one hot key still saturates one node</title>
+      <link>https://designgurus.substack.com/p/how-to-prevent-hot-keys-and-hot-partitions</link>
+      <description>The piece cites DynamoDB's per-partition limits of about 3,000 read and 1,000 write units a second.</description>
+      <source>System Design Nuggets</source>
+      <guid isPermaLink="true">https://designgurus.substack.com/p/how-to-prevent-hot-keys-and-hot-partitions</guid>
+      <pubDate>Tue, 24 Nov 2026 20:19:20 +0600</pubDate>
+    </item>
+    <item>
+      <title>A write can be acknowledged and then vanish with no error; the gap is between acknowledged and durable</title>
+      <link>https://designgurus.substack.com/p/10-reasons-your-distributed-system</link>
+      <description>Illustrations: four seconds of replication lag cost several thousand committed orders on failover, and a 500-message batch with auto-commit left about 250 notifications unsent.</description>
+      <source>System Design Nuggets</source>
+      <guid isPermaLink="true">https://designgurus.substack.com/p/10-reasons-your-distributed-system</guid>
+      <pubDate>Fri, 27 Nov 2026 22:01:37 +0600</pubDate>
+    </item>
+    <item>
+      <title>An AI code assistant is three systems with three different constraints</title>
+      <link>https://newsletter.systemdesign.one/p/how-to-build-ai-coding-assistant</link>
+      <description>Autocomplete is latency-bound, chat is knowledge-bound and agent mode is trust-bound.</description>
+      <source>Neo Kim</source>
+      <guid isPermaLink="true">https://newsletter.systemdesign.one/p/how-to-build-ai-coding-assistant</guid>
+      <pubDate>Tue, 24 Nov 2026 17:52:22 +0600</pubDate>
+    </item>
+    <item>
+      <title>Fourteen microservice interview scenarios, each with its failure mode named</title>
+      <link>https://newsletter.systemdesign.one/p/microservices-scenario-based-interview-questions</link>
+      <description>Covers async messaging, retries with jitter, bulkheads and two-phase commit.</description>
+      <source>Neo Kim</source>
+      <guid isPermaLink="true">https://newsletter.systemdesign.one/p/microservices-scenario-based-interview-questions</guid>
+      <pubDate>Wed, 25 Nov 2026 20:34:06 +0600</pubDate>
+    </item>
+    <item>
+      <title>AI took 82.7% of US venture dollars through Q3 2026, while the AI selloff hit public markets</title>
+      <link>https://www.the-founders-corner.com/p/nvidia-brings-back-jensen-huang-fcc</link>
+      <description>The S&amp;P 500 closed Nov 20 down 11.6% from its Oct 6 record, Nvidia is down 47.5% from its peak, and Anthropic closed 6.4% above its $83 IPO price.</description>
+      <source>The Founders Corner</source>
+      <guid isPermaLink="true">https://www.the-founders-corner.com/p/nvidia-brings-back-jensen-huang-fcc</guid>
+      <pubDate>Sat, 28 Nov 2026 17:48:01 +0600</pubDate>
+    </item>
+    <item>
+      <title>Europe's founder count is up 80% in two years, but pension money is still a rounding error</title>
+      <link>https://www.thevccorner.com/p/european-tech-atomico-interview</link>
+      <description>Atomico reports a record 40,000 new tech founders this year, with Europe at 29% of the world's new tech founders.</description>
+      <source>The VC Corner (Tom Wehmeier interview)</source>
+      <guid isPermaLink="true">https://www.thevccorner.com/p/european-tech-atomico-interview</guid>
+      <pubDate>Fri, 27 Nov 2026 17:25:13 +0600</pubDate>
+    </item>
+    <item>
+      <title>Founders who price rounds off recently funded competitors are anchoring on survivorship bias</title>
+      <link>https://www.thevccorner.com/p/startup-valuation-trap</link>
+      <description>Carta's median seed post-money reached $24M at end-2025, up from $18M a year earlier.</description>
+      <source>The VC Corner</source>
+      <guid isPermaLink="true">https://www.thevccorner.com/p/startup-valuation-trap</guid>
+      <pubDate>Mon, 23 Nov 2026 18:02:49 +0600</pubDate>
+    </item>
+    <item>
+      <title>The Series A revenue bar that gets published is set by outliers</title>
+      <link>https://www.the-founders-corner.com/p/the-series-a-number-nobody-publishes</link>
+      <description>Of 72 US Series A rounds from March to June 2026, only eight disclosed any revenue.</description>
+      <source>The Founders Corner</source>
+      <guid isPermaLink="true">https://www.the-founders-corner.com/p/the-series-a-number-nobody-publishes</guid>
+      <pubDate>Wed, 25 Nov 2026 15:02:06 +0600</pubDate>
+    </item>
+    <item>
+      <title>AI shopping agents picked the more trusted seller, and better return policies won 86% of equal-price matchups</title>
+      <link>https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents</link>
+      <description>Across 11,307 agent runs, guest checkout let agents reach the end of the form in 81% of runs, and checkouts that forced signup stopped them.</description>
+      <source>TLDR Founders, The VC Corner (a16z)</source>
+      <guid isPermaLink="true">https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents</guid>
+      <pubDate>Sun, 29 Nov 2026 21:12:35 +0600</pubDate>
+    </item>
+    <item>
+      <title>Fundraising bar is much higher: sub-$10M AI companies show about 900% median growth</title>
+      <link>https://www.saastr.com/the-bar-to-get-funded-is-far-higher-than-most-founders-realize-900-median-growth-under-10m-115-at-100m-and-655k-in-revenue-per-employee/</link>
+      <description>Companies at $100M or more show 115% median growth, and revenue per employee is $655K.</description>
+      <source>TLDR Founders</source>
+      <guid isPermaLink="true">https://www.saastr.com/the-bar-to-get-funded-is-far-higher-than-most-founders-realize-900-median-growth-under-10m-115-at-100m-and-655k-in-revenue-per-employee/</guid>
+      <pubDate>Thu, 26 Nov 2026 19:42:29 +0600</pubDate>
+    </item>
+    <item>
+      <title>Gumloop switched to pass-through AI pricing, reporting Pro trial conversion up 42%</title>
+      <link>https://www.growthunhinged.com/p/pass-through-pricing-for-ai</link>
+      <description>Token and compute costs pass through, plus an 8% orchestration fee.</description>
+      <source>TLDR Founders (Growth Unhinged)</source>
+      <guid isPermaLink="true">https://www.growthunhinged.com/p/pass-through-pricing-for-ai</guid>
+      <pubDate>Mon, 23 Nov 2026 19:42:07 +0600</pubDate>
+    </item>
+    <item>
+      <title>Roma's loop: agents do the work, humans make two approval calls, and a feature shipped the same day</title>
+      <link>https://www.the-ai-corner.com/p/why-we-invested-in-roma-yc-f26-ai-agents-todo-list</link>
+      <description>Grok Bot read a user email and handed the job to Claude Code.</description>
+      <source>The AI Corner</source>
+      <guid isPermaLink="true">https://www.the-ai-corner.com/p/why-we-invested-in-roma-yc-f26-ai-agents-todo-list</guid>
+      <pubDate>Wed, 25 Nov 2026 23:52:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>Boat rents agent computers about 9 to 13 times below incumbents, and says it hit a $3.3M run rate</title>
+      <link>https://www.the-ai-corner.com/p/boat-playbook-ai-agent-computers-3-3m-run-rate</link>
+      <description>Boat prices a 4 vCPU, 8 GB machine at $0.036 an hour, against about $242 a month on E2B or Daytona at list price, and reports 2,900 paying customers and 48% gross margin.</description>
+      <source>The AI Corner</source>
+      <guid isPermaLink="true">https://www.the-ai-corner.com/p/boat-playbook-ai-agent-computers-3-3m-run-rate</guid>
+      <pubDate>Fri, 27 Nov 2026 03:07:40 +0600</pubDate>
+    </item>
+    <item>
+      <title>A shared scoring method ends roadmap arguments, and most ideas should start with low confidence</title>
+      <link>https://www.the-founders-corner.com/p/the-3-number-formula-that-ends-every</link>
+      <description>A worked example of six features: bulk import scores 448 under the multiplication, while AI route optimisation scores 54.</description>
+      <source>The Founders Corner</source>
+      <guid isPermaLink="true">https://www.the-founders-corner.com/p/the-3-number-formula-that-ends-every</guid>
+      <pubDate>Thu, 26 Nov 2026 15:01:42 +0600</pubDate>
+    </item>
+    <item>
+      <title>Stop asking users what they want; ask about past behaviour, estimates and prices</title>
+      <link>https://newsletter.posthog.com/p/user-interviews</link>
+      <description>The guide argues users describe what they think they want, so ask about the last time they did something, ask for rough numbers, and use a pricing ladder.</description>
+      <source>PostHog (build mode)</source>
+      <guid isPermaLink="true">https://newsletter.posthog.com/p/user-interviews</guid>
+      <pubDate>Tue, 24 Nov 2026 01:01:02 +0600</pubDate>
+    </item>
+    <item>
+      <title>The Explorer Pattern: build a working solution first, then sync with other teams</title>
+      <link>https://leadershipintech.com/links/23816/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</link>
+      <description>AI makes code cheap to write and rework, so coordinating across teams before building is now the bottleneck.</description>
+      <source>Leadership in Tech (Will Larson)</source>
+      <guid isPermaLink="true">https://leadershipintech.com/links/23816/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</guid>
+      <pubDate>Thu, 26 Nov 2026 13:07:24 +0600</pubDate>
+    </item>
+    <item>
+      <title>AI designs met 77.9% of scorecard criteria from synthesised findings, against 69.5% from raw comments</title>
+      <link>https://www.nngroup.com/articles/raw-data-vs-synthesized-data/</link>
+      <description>The 8.4-point gap comes from a small sample, and the raw comments describe problems but rarely say what to build.</description>
+      <source>TLDR Design (NN/g)</source>
+      <guid isPermaLink="true">https://www.nngroup.com/articles/raw-data-vs-synthesized-data/</guid>
+      <pubDate>Fri, 27 Nov 2026 19:36:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>Google Play will require foldable-ready apps from April 2027</title>
+      <link>https://www.digitaltrends.com/phones/google-play-will-require-foldable-ready-apps-starting-in-april-2027/</link>
+      <description>Apps must fill the screen without letterboxing, keep activity on fold or rotate, and support multi-window.</description>
+      <source>TLDR Design (Digital Trends)</source>
+      <guid isPermaLink="true">https://www.digitaltrends.com/phones/google-play-will-require-foldable-ready-apps-starting-in-april-2027/</guid>
+      <pubDate>Mon, 23 Nov 2026 19:36:08 +0600</pubDate>
+    </item>
+    <item>
+      <title>Figma's agent in Dev Mode answers design questions and prepares code snippets</title>
+      <link>https://ux-news.com/figma-agent-dev-mode-design-handoff/</link>
+      <description>Dev seats can chat without edits, and Full seats can request edits.</description>
+      <source>TLDR Design (UX News)</source>
+      <guid isPermaLink="true">https://ux-news.com/figma-agent-dev-mode-design-handoff/</guid>
+      <pubDate>Tue, 24 Nov 2026 19:40:42 +0600</pubDate>
+    </item>
+    <item>
+      <title>59% of 1,478 UX respondents built their own AI tool in the past six months</title>
+      <link>https://marieclairedean.substack.com/p/design-tools-just-got-personal</link>
+      <description>Of 1,478 respondents, 59% built a tool with AI in the previous six months.</description>
+      <source>TLDR Design (Marie Claire Dean)</source>
+      <guid isPermaLink="true">https://marieclairedean.substack.com/p/design-tools-just-got-personal</guid>
+      <pubDate>Tue, 24 Nov 2026 19:40:42 +0600</pubDate>
+    </item>
+    <item>
+      <title>ChatGPT temporary chats are not fully private: OpenAI may keep a copy for up to 30 days</title>
+      <link>https://www.whytryai.com/p/chatgpt-temporary-chat</link>
+      <description>Closing a temporary chat does not delete it on the spot.</description>
+      <source>Why Try AI</source>
+      <guid isPermaLink="true">https://www.whytryai.com/p/chatgpt-temporary-chat</guid>
+      <pubDate>Thu, 26 Nov 2026 16:13:26 +0600</pubDate>
+    </item>
+    <item>
+      <title>Remove your data from people-search sites: free opt-outs beat paid services in the first pass</title>
+      <link>https://www.the-ai-corner.com/p/delete-yourself-from-data-brokers-ai-agent-2026</link>
+      <description>Consumer Reports found manual opt-outs removed 70% of listings within a week, while seven paid services removed 35% of 332 listings after four months.</description>
+      <source>The AI Corner</source>
+      <guid isPermaLink="true">https://www.the-ai-corner.com/p/delete-yourself-from-data-brokers-ai-agent-2026</guid>
+      <pubDate>Fri, 27 Nov 2026 21:14:26 +0600</pubDate>
+    </item>
+    <item>
+      <title>Take Your Curiosity Seriously</title>
+      <link>https://sharif.io/curiosity?aid=reclN5wOVYaM59m2E</link>
+      <description>Sharif Shameem: indulge curiosity in projects with no clear payoff, because it draws you to ideas you cannot yet reason through.</description>
+      <source>Pointer #772</source>
+      <guid isPermaLink="true">https://sharif.io/curiosity?aid=reclN5wOVYaM59m2E</guid>
+      <pubDate>Fri, 27 Nov 2026 20:30:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>You Don't Get Paid For What You Did, But For What You're Going To Do</title>
+      <link>https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did?aid=recjir1xENGknNi12</link>
+      <description>Kent Beck: pay follows expected future value, not past output, which he admits may be wrong but is worth testing.</description>
+      <source>Pointer #772</source>
+      <guid isPermaLink="true">https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did?aid=recjir1xENGknNi12</guid>
+      <pubDate>Fri, 27 Nov 2026 20:30:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>Tech Predictions For 2027 And Beyond</title>
+      <link>https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html?aid=recCdjeEI3POobnqD</link>
+      <description>Werner Vogels: a techno-optimist's list of predictions, with a reality check on bad actors and geopolitics.</description>
+      <source>Pointer #772</source>
+      <guid isPermaLink="true">https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html?aid=recCdjeEI3POobnqD</guid>
+      <pubDate>Fri, 27 Nov 2026 20:30:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>The Explorer Pattern For Product Invention And Development</title>
+      <link>https://lethain.com/explorer-pattern/?aid=recIx6yDBuXJJnkps</link>
+      <description>Will Larson: build a functional implementation that minimises cross-team impact, then reconcile with other teams, accepting rework.</description>
+      <source>Pointer #772</source>
+      <guid isPermaLink="true">https://lethain.com/explorer-pattern/?aid=recIx6yDBuXJJnkps</guid>
+      <pubDate>Fri, 27 Nov 2026 20:30:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>I'm A 100x Engineer Now</title>
+      <link>https://veszelovszki.com/a/tpe/?aid=recV0oiQfVHZP3cqP</link>
+      <description>David Veszelovszki: after 30 years of coding, AI helped with decisions and research, and he owns the decisions it prepares.</description>
+      <source>Pointer #772</source>
+      <guid isPermaLink="true">https://veszelovszki.com/a/tpe/?aid=recV0oiQfVHZP3cqP</guid>
+      <pubDate>Fri, 27 Nov 2026 20:30:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>How To Be More Ambitious: A Tutorial For Humans With Models</title>
+      <link>https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models?aid=recAJYP0ZNoa2fPQE</link>
+      <description>Felix Rieseberg: ambition in four types, Speed, Altitude, Depth and Range.</description>
+      <source>Pointer #772</source>
+      <guid isPermaLink="true">https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models?aid=recAJYP0ZNoa2fPQE</guid>
+      <pubDate>Fri, 27 Nov 2026 20:30:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>Why High Achievers Always Have Impostor Syndrome</title>
+      <link>https://alifeengineered.substack.com/p/why-high-achievers-always-have-impostor-9b1?aid=recHht1eNGvHpIr2J</link>
+      <description>Steve Huynh: most colleagues who confide in him feel like impostors, which he estimates at around 90% of the time.</description>
+      <source>Pointer #772</source>
+      <guid isPermaLink="true">https://alifeengineered.substack.com/p/why-high-achievers-always-have-impostor-9b1?aid=recHht1eNGvHpIr2J</guid>
+      <pubDate>Fri, 27 Nov 2026 20:30:59 +0600</pubDate>
+    </item>
+    <item>
+      <title>How to Set And Protect Your Boundaries At Work</title>
+      <link>https://news.theuncommonexecutive.com/p/how-to-set-boundaries-when-everything?aid=recfaPZdX2UlhWXLE</link>
+      <description>Yue Zhao: three common reasons people fail to protect their boundaries in high-pressure environments.</description>
+      <source>Pointer #771</source>
+      <guid isPermaLink="true">https://news.theuncommonexecutive.com/p/how-to-set-boundaries-when-everything?aid=recfaPZdX2UlhWXLE</guid>
+      <pubDate>Tue, 24 Nov 2026 20:30:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>How Can I Spot The Early Signs That A Change Is Going Off Track?</title>
+      <link>https://andiroberts.com/leadership-questions/organisational-change-going-off-track?aid=reckbsEaqYa1v0SnF</link>
+      <description>Andi Roberts: watch for unexpected behaviour, repeated exceptions, workarounds and positive surprises before deciding whether to intervene.</description>
+      <source>Pointer #771</source>
+      <guid isPermaLink="true">https://andiroberts.com/leadership-questions/organisational-change-going-off-track?aid=reckbsEaqYa1v0SnF</guid>
+      <pubDate>Tue, 24 Nov 2026 20:30:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>How Do You Become Known As A Good Engineer?</title>
+      <link>https://www.approachwithalacrity.com/p/how-do-you-become-known-as-a-good?aid=rec5vtn8Dl0Ppkm1f</link>
+      <description>Leila Clark: hiring managers see the same AI-generated applications, so candidates who show real effort stand out.</description>
+      <source>Pointer #771</source>
+      <guid isPermaLink="true">https://www.approachwithalacrity.com/p/how-do-you-become-known-as-a-good?aid=rec5vtn8Dl0Ppkm1f</guid>
+      <pubDate>Tue, 24 Nov 2026 20:30:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>Shipping 100+ PRs To Production In A Week</title>
+      <link>https://lethain.com/passing-100-prs-in-a-week/?aid=rece54DquUmAbA62t</link>
+      <description>Will Larson: how a six-year-old fintech company retrofitted its approach to ship more than 100 PRs in a week.</description>
+      <source>Pointer #771</source>
+      <guid isPermaLink="true">https://lethain.com/passing-100-prs-in-a-week/?aid=rece54DquUmAbA62t</guid>
+      <pubDate>Tue, 24 Nov 2026 20:30:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>Deterministic Simulation Testing</title>
+      <link>https://martinfowler.com/articles/deterministic-simulation-testing.html?aid=recV4hl1rs2jYACjJ</link>
+      <description>Unmesh Joshi: replace real clocks, networks and storage with simulated components so every distributed-system failure is reproducible.</description>
+      <source>Pointer #771</source>
+      <guid isPermaLink="true">https://martinfowler.com/articles/deterministic-simulation-testing.html?aid=recV4hl1rs2jYACjJ</guid>
+      <pubDate>Tue, 24 Nov 2026 20:30:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>The Ultimate List Of Best Software Architecture Books (2027)</title>
+      <link>https://www.workingsoftware.dev/the-ultimate-list-of-software-architecture-books/?aid=rectNOwvmjKZL0R9w</link>
+      <description>Patrick Roos: a list of architecture books to read in 2027, plus what is coming.</description>
+      <source>Pointer #771</source>
+      <guid isPermaLink="true">https://www.workingsoftware.dev/the-ultimate-list-of-software-architecture-books/?aid=rectNOwvmjKZL0R9w</guid>
+      <pubDate>Tue, 24 Nov 2026 20:30:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>10 Lessons For Agentic Coding</title>
+      <link>https://www.dbreunig.com/2026/05/04/10-lessons-for-agentic-coding.html?aid=recVibEyLi6cC3FY9</link>
+      <description>Drew Breunig: a running list of durable guidance for any coding agent, not tied to one tool.</description>
+      <source>Pointer #771</source>
+      <guid isPermaLink="true">https://www.dbreunig.com/2026/05/04/10-lessons-for-agentic-coding.html?aid=recVibEyLi6cC3FY9</guid>
+      <pubDate>Tue, 24 Nov 2026 20:30:46 +0600</pubDate>
+    </item>
+    <item>
+      <title>Rackspace will shut down Spot Kubernetes on December 8 after a breach</title>
+      <link>https://links.tldrnewsletter.com/5ZbkwI</link>
+      <source>TLDR IT</source>
+      <guid isPermaLink="true">https://links.tldrnewsletter.com/5ZbkwI</guid>
+      <pubDate>Thu, 26 Nov 2026 19:48:00 +0600</pubDate>
+    </item>
+    <item>
+      <title>CrowdStrike agrees to buy Zscaler for $43.9B, all in stock</title>
+      <link>https://therecord.media/crowdstrike-zscaler</link>
+      <source>TLDR IT</source>
+      <guid isPermaLink="true">https://therecord.media/crowdstrike-zscaler</guid>
+      <pubDate>Tue, 24 Nov 2026 19:48:09 +0600</pubDate>
+    </item>
+    <item>
+      <title>Amazon buys Decart's optimisation stack, team and researchers for $7.5B</title>
+      <link>https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/</link>
+      <source>TLDR AI</source>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/</guid>
+      <pubDate>Mon, 23 Nov 2026 21:28:36 +0600</pubDate>
+    </item>
+    <item>
+      <title>Nvidia pauses server shipments to Southeast Asia</title>
+      <link>https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</link>
+      <source>TLDR IT</source>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</guid>
+      <pubDate>Fri, 27 Nov 2026 19:49:20 +0600</pubDate>
+    </item>
+    <item>
+      <title>jQuery 4.1 is out, and 3.8 is the last planned 3.x feature release</title>
+      <link>https://blog.jquery.com/2026/11/17/jquery-4-1-0-and-3-8-0-released-passing-the-torch/</link>
+      <source>JavaScript Weekly</source>
+      <guid isPermaLink="true">https://blog.jquery.com/2026/11/17/jquery-4-1-0-and-3-8-0-released-passing-the-torch/</guid>
+      <pubDate>Tue, 24 Nov 2026 23:44:27 +0600</pubDate>
+    </item>
+    <item>
+      <title>The median mobile page added only 7KB of JavaScript over the past year</title>
+      <link>https://www.iron-out.io/blog/has-the-web-stopped-getting-heavier/</link>
+      <source>Frontend Focus</source>
+      <guid isPermaLink="true">https://www.iron-out.io/blog/has-the-web-stopped-getting-heavier/</guid>
+      <pubDate>Thu, 26 Nov 2026 00:17:36 +0600</pubDate>
+    </item>
+    <item>
+      <title>Kubernetes 1.38 sneak peek</title>
+      <link>https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/</link>
+      <source>TLDR DevOps</source>
+      <guid isPermaLink="true">https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/</guid>
+      <pubDate>Wed, 25 Nov 2026 18:44:18 +0600</pubDate>
+    </item>
+    <item>
+      <title>Tidal will remove tracks it considers fully AI-generated from December 9</title>
+      <link>https://www.whytryai.com/p/sunday-rundown-167-strong-coding</link>
+      <source>Why Try AI</source>
+      <guid isPermaLink="true">https://www.whytryai.com/p/sunday-rundown-167-strong-coding</guid>
+      <pubDate>Sun, 29 Nov 2026 16:07:32 +0600</pubDate>
+    </item>
+    <item>
+      <title>Microsoft declares a code red after a 24-hour 365 outage</title>
+      <link>https://links.tldrnewsletter.com/pJz7F7</link>
+      <source>TLDR IT</source>
+      <guid isPermaLink="true">https://links.tldrnewsletter.com/pJz7F7</guid>
+      <pubDate>Wed, 25 Nov 2026 19:49:47 +0600</pubDate>
+    </item>
+    <item>
+      <title>Ladybird browser reaches alpha on macOS and Linux</title>
+      <link>https://ladybird.org/posts/alpha/</link>
+      <source>TLDR</source>
+      <guid isPermaLink="true">https://ladybird.org/posts/alpha/</guid>
+      <pubDate>Tue, 24 Nov 2026 18:01:31 +0600</pubDate>
+    </item>
+    <item>
+      <title>Workday completes its acquisition of C1.ai</title>
+      <link>https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html</link>
+      <source>TLDR IT</source>
+      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html</guid>
+      <pubDate>Tue, 24 Nov 2026 19:48:09 +0600</pubDate>
+    </item>
+  </channel>
+</rss>

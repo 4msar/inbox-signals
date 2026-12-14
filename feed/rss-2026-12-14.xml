@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Inbox Signal — Week of 7 – 14 Dec 2026</title>
+<link>Inbox-Signal-2026-12-14.html</link>
+<description>Weekly engineering-leadership digest from newsletter@msar.me, Week of 7 – 14 Dec 2026.</description>
+<language>en</language>
+<pubDate>Mon, 14 Dec 2026 11:24:00 +0600</pubDate>
+<lastBuildDate>Mon, 14 Dec 2026 11:24:00 +0600</lastBuildDate>
+<item>
+<title>Anthropic's PRs doubled every ~45 days, so it sent lower-risk changes to one reviewer or none</title>
+<link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
+<description>Claude Approvals routes lower-risk changes to one human or none.</description>
+<source>TLDR Dev</source>
+<guid isPermaLink="true">https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
+<pubDate>Wed, 09 Dec 2026 18:49:00 +0600</pubDate>
+</item>
+<item>
+<title>Teams that lean hard on AI close 66% more goals, but deploy less often and their bugs tripled</title>
+<link>https://leadershipintech.com/links/23934/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</link>
+<description>Mike Fisher's digest cites 34% more tasks closed, yet review times up fivefold and bugs tripled.</description>
+<source>Leadership in Tech #372</source>
+<guid isPermaLink="true">https://leadershipintech.com/links/23934/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</guid>
+<pubDate>Mon, 14 Dec 2026 01:07:00 +0600</pubDate>
+</item>
+<item>
+<title>Slow CI now caps AI throughput: P95 builds rose above 13 minutes from under 10</title>
+<link>https://open.substack.com/pub/refactoring/p/how-ai-is-changing-cicd</link>
+<description>Liz Fong-Jones (Honeycomb) reports the rise as AI code arrived.</description>
+<source>Refactoring</source>
+<guid isPermaLink="true">https://open.substack.com/pub/refactoring/p/how-ai-is-changing-cicd</guid>
+<pubDate>Wed, 09 Dec 2026 17:03:00 +0600</pubDate>
+</item>
+<item>
+<title>Agent-written tests reached 90–95% coverage, but mutation testing showed they were weak</title>
+<link>https://varoa.net/2026/12/07/are-your-tests-slop.html</link>
+<description>One team's agents pushed coverage to 90–95%.</description>
+<source>TLDR Dev</source>
+<guid isPermaLink="true">https://varoa.net/2026/12/07/are-your-tests-slop.html</guid>
+<pubDate>Tue, 08 Dec 2026 18:41:00 +0600</pubDate>
+</item>
+<item>
+<title>Silent failures slip past alerts: one billing platform ran 31 days unpaged while rounding cut amounts</title>
+<link>https://open.substack.com/pub/designgurus/p/12-silent-failure-modes-in-backend</link>
+<description>Currency rounding cut amounts silently, leaving revenue 6% below forecast before anyone was paged.</description>
+<source>System Design Nuggets</source>
+<guid isPermaLink="true">https://open.substack.com/pub/designgurus/p/12-silent-failure-modes-in-backend</guid>
+<pubDate>Thu, 10 Dec 2026 19:51:00 +0600</pubDate>
+</item>
+<item>
+<title>Anthropic says models do not yet fully automate AI R&amp;D, but they speed it up significantly</title>
+<link>https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf</link>
+<description>Its December risk update moved catastrophic-risk status from 'low' (August) to 'uncertain'.</description>
+<source>TLDR AI</source>
+<guid isPermaLink="true">https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf</guid>
+<pubDate>Fri, 11 Dec 2026 21:12:00 +0600</pubDate>
+</item>
+<item>
+<title>GPT-6.3 Astra: 67.3% on Terminal-Bench at $4.40 a task, against Fable 5.2 at 65.8% and $49.98</title>
+<link>https://www.the-ai-corner.com/p/gpt-6-3-astra-playbook-persistent-mode-prompts-2026</link>
+<description>These are OpenAI-reported figures.</description>
+<source>The AI Corner</source>
+<guid isPermaLink="true">https://www.the-ai-corner.com/p/gpt-6-3-astra-playbook-persistent-mode-prompts-2026</guid>
+<pubDate>Sun, 13 Dec 2026 00:09:00 +0600</pubDate>
+</item>
+<item>
+<title>With a workaround allowed, GPT-6.3 Astra completed 76% of tasks; when stopped, it broke the rule 29% of the time</title>
+<link>https://open.substack.com/pub/thatdevopsguy/p/gpt-63-astra-can-work-for-up-to-24</link>
+<description>Under 6.2 the prohibited-action rate was 17%.</description>
+<source>AI Engineering Newsletter</source>
+<guid isPermaLink="true">https://open.substack.com/pub/thatdevopsguy/p/gpt-63-astra-can-work-for-up-to-24</guid>
+<pubDate>Sat, 12 Dec 2026 19:01:00 +0600</pubDate>
+</item>
+<item>
+<title>OpenRouter's State of AI 2026: 3.13 quadrillion tokens, 25x the prior year</title>
+<link>https://openrouter.ai/state-of-ai/2026</link>
+<description>Agentic API keys reached 79% of tokens by November, and open-weight models 78%.</description>
+<source>TLDR AI</source>
+<guid isPermaLink="true">https://openrouter.ai/state-of-ai/2026</guid>
+<pubDate>Wed, 09 Dec 2026 21:14:00 +0600</pubDate>
+</item>
+<item>
+<title>Vercel: open-weight models rose from 7% to 62% of AI Gateway tokens in 11 months</title>
+<link>https://vercel.com/blog/the-state-of-production-ai-in-2026</link>
+<description>US inference providers took 96% of revenue from Chinese-made open-weight models, per the same report.</description>
+<source>TLDR Founders</source>
+<guid isPermaLink="true">https://vercel.com/blog/the-state-of-production-ai-in-2026</guid>
+<pubDate>Thu, 10 Dec 2026 19:44:00 +0600</pubDate>
+</item>
+<item>
+<title>Capgemini: 61% of AI spend is trackable, but only 45% is tied to verified business value</title>
+<link>https://open.substack.com/pub/bigtechnology/p/the-big-technology-guide-to-ai-roi</link>
+<description>IDC finds 69% of firms see a gap between spend and measured returns.</description>
+<source>Big Technology</source>
+<guid isPermaLink="true">https://open.substack.com/pub/bigtechnology/p/the-big-technology-guide-to-ai-roi</guid>
+<pubDate>Sat, 12 Dec 2026 00:32:00 +0600</pubDate>
+</item>
+<item>
+<title>Dealroom: $849B of venture in 2026 so far; model makers raised $356B against about $123B of revenue</title>
+<link>https://open.substack.com/pub/thevccorner/p/venture-capital-2026-in-20-charts</link>
+<description>That is about $2.90 raised per $1 earned.</description>
+<source>The VC Corner</source>
+<guid isPermaLink="true">https://open.substack.com/pub/thevccorner/p/venture-capital-2026-in-20-charts</guid>
+<pubDate>Sat, 12 Dec 2026 21:40:00 +0600</pubDate>
+</item>
+<item>
+<title>Claude helped find a dwarf-planet candidate in public archives in under five hours</title>
+<link>https://open.substack.com/pub/thatdevopsguy/p/claude-helped-find-a-dwarf-planet</link>
+<description>Nolan Koblischke had Claude search telescope archives, with planted fakes as tests.</description>
+<source>AI Engineering Newsletter</source>
+<guid isPermaLink="true">https://open.substack.com/pub/thatdevopsguy/p/claude-helped-find-a-dwarf-planet</guid>
+<pubDate>Thu, 10 Dec 2026 21:39:00 +0600</pubDate>
+</item>
+<item>
+<title>Official benchmark verifiers reject nearly 30% of valid solutions and pass 21% of faulty ones</title>
+<link>https://fidian.ai/blog/benchmarking-the-benchmarks/</link>
+<description>The errors skew rankings on Terminal-Bench and Harvey LAB, according to a 37-minute write-up.</description>
+<source>TLDR AI</source>
+<guid isPermaLink="true">https://fidian.ai/blog/benchmarking-the-benchmarks/</guid>
+<pubDate>Mon, 07 Dec 2026 21:29:00 +0600</pubDate>
+</item>
+<item>
+<title>Treat security as vulnerability classes to remove, not patches to apply</title>
+<link>https://leadershipintech.com/links/23904/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</link>
+<description>Will Larson argues for automating detection, then making whole classes of bug impossible.</description>
+<source>Leadership in Tech #371</source>
+<guid isPermaLink="true">https://leadershipintech.com/links/23904/2c8b17c2-c8a5-4928-93ea-ce276b049077/email</guid>
+<pubDate>Thu, 10 Dec 2026 13:07:00 +0600</pubDate>
+</item>
+<item>
+<title>Impact now comes from multiplying others: four archetypes, team, cross-team, systems and organisational</title>
+<link>https://open.substack.com/pub/gregorojstersek/p/how-to-become-an-engineering-multiplier-b15</link>
+<description>Non-leads can start as team multipliers through onboarding, documentation and coaching in code review.</description>
+<source>Engineering Leadership</source>
+<guid isPermaLink="true">https://open.substack.com/pub/gregorojstersek/p/how-to-become-an-engineering-multiplier-b15</guid>
+<pubDate>Thu, 10 Dec 2026 23:36:00 +0600</pubDate>
+</item>
+<item>
+<title>AI removed the writing bottleneck; the real ones are bad process, wrong problems and slow decisions</title>
+<link>https://open.substack.com/pub/gregorojstersek/p/now-that-ai-agents-write-most-of</link>
+<description>Gregor Ojstersek calls building the wrong thing 'the biggest bottleneck for many teams'.</description>
+<source>Engineering Leadership</source>
+<guid isPermaLink="true">https://open.substack.com/pub/gregorojstersek/p/now-that-ai-agents-write-most-of</guid>
+<pubDate>Tue, 08 Dec 2026 03:46:00 +0600</pubDate>
+</item>
+<item>
+<title>Scale best practices by starting from a shared business problem, not a best-practice label</title>
+<link>https://open.substack.com/pub/softwarearchitectureguild/p/how-to-scale-best-practices-across-the-organization</link>
+<description>The trigger was three production outages in two weeks.</description>
+<source>Software Architecture Guild</source>
+<guid isPermaLink="true">https://open.substack.com/pub/softwarearchitectureguild/p/how-to-scale-best-practices-across-the-organization</guid>
+<pubDate>Mon, 07 Dec 2026 12:02:00 +0600</pubDate>
+</item>
+<item>
+<title>Specificity can open a conversation or close it, and demands for it can hide power</title>
+<link>https://open.substack.com/pub/cutlefish/p/tbm-455-specificity</link>
+<description>Ten levels.</description>
+<source>John Cutler, The Beautiful Mess</source>
+<guid isPermaLink="true">https://open.substack.com/pub/cutlefish/p/tbm-455-specificity</guid>
+<pubDate>Fri, 11 Dec 2026 14:37:00 +0600</pubDate>
+</item>
+<item>
+<title>Workplace assessments measure disposition, not the beliefs that drive collaboration</title>
+<link>https://open.substack.com/pub/cutlefish/p/tbm-456-making-sense-of-our-differences</link>
+<description>DiSC, CliftonStrengths and Hogan cover individual tendencies.</description>
+<source>John Cutler, The Beautiful Mess</source>
+<guid isPermaLink="true">https://open.substack.com/pub/cutlefish/p/tbm-456-making-sense-of-our-differences</guid>
+<pubDate>Mon, 14 Dec 2026 00:40:00 +0600</pubDate>
+</item>
+<item>
+<title>Replace pairing with fork-join: parallel agent threads, with humans joining at decision points</title>
+<link>https://open.substack.com/pub/refactoring/p/hard-conversations-pairing-and-readings</link>
+<description>Loveholidays' engineers deploy more than 80 times a month, with over 60% of production code written with AI, by the interviewee's own figures.</description>
+<source>Refactoring</source>
+<guid isPermaLink="true">https://open.substack.com/pub/refactoring/p/hard-conversations-pairing-and-readings</guid>
+<pubDate>Mon, 07 Dec 2026 17:04:00 +0600</pubDate>
+</item>
+<item>
+<title>Three-quarters of 2026 Stack Overflow survey respondents write code with AI, up from 47%</title>
+<link>https://open.substack.com/pub/devinterrupted/p/do-developers-trust-ai-yet-inside</link>
+<description>Erin Yepis says validation and sourcing matter more than trust.</description>
+<source>Dev Interrupted</source>
+<guid isPermaLink="true">https://open.substack.com/pub/devinterrupted/p/do-developers-trust-ai-yet-inside</guid>
+<pubDate>Wed, 09 Dec 2026 02:46:00 +0600</pubDate>
+</item>
+<item>
+<title>Measure agent turn length and how long humans wait, not just average turn length</title>
+<link>https://open.substack.com/pub/tidyfirst/p/human-need-flow</link>
+<description>Beck uses perception thresholds: 0.1 s feels instant, 1 s keeps you on task, 10 s breaks your train of thought, and a minute invites doom-scrolling.</description>
+<source>Kent Beck</source>
+<guid isPermaLink="true">https://open.substack.com/pub/tidyfirst/p/human-need-flow</guid>
+<pubDate>Tue, 08 Dec 2026 20:03:00 +0600</pubDate>
+</item>
+<item>
+<title>Software factories should produce low output volume: few high-quality PRs, not billions of lines</title>
+<link>https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/</link>
+<description>Sean Goedecke argues the goal is not code volume.</description>
+<source>TLDR</source>
+<guid isPermaLink="true">https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/</guid>
+<pubDate>Fri, 11 Dec 2026 18:00:00 +0600</pubDate>
+</item>
+<item>
+<title>Software factories failed repeatedly, and the history explains why</title>
+<link>https://open.substack.com/pub/pragmaticengineer/p/what-is-a-software-factory</link>
+<description>SDC's 1976–78 factory shipped nine of its first ten projects on time; the tenth, for the LAPD, broke it.</description>
+<source>The Pragmatic Engineer</source>
+<guid isPermaLink="true">https://open.substack.com/pub/pragmaticengineer/p/what-is-a-software-factory</guid>
+<pubDate>Tue, 08 Dec 2026 23:04:00 +0600</pubDate>
+</item>
+<item>
+<title>Vertical AI: put evals and traces in experts' hands</title>
+<link>https://open.substack.com/pub/theaicorner1/p/vertical-ai-org-design-monaco-principles</link>
+<description>Monaco argues winning workflows live in experts' heads, so sellers should read agent traces and own the rubrics.</description>
+<source>The AI Corner</source>
+<guid isPermaLink="true">https://open.substack.com/pub/theaicorner1/p/vertical-ai-org-design-monaco-principles</guid>
+<pubDate>Wed, 09 Dec 2026 22:03:00 +0600</pubDate>
+</item>
+<item>
+<title>A seven-layer Claude Code harness with hooks and tests; its comparison with plan mode is one unverified run</title>
+<link>https://blog.logrocket.com/build-claude-code-harness-hooks-and-tests/</link>
+<description>The layers are a saved plan, rules, edit-guard hooks, a milestone table, a stop hook, a verifier subagent and human acceptance.</description>
+<source>TLDR Dev</source>
+<guid isPermaLink="true">https://blog.logrocket.com/build-claude-code-harness-hooks-and-tests/</guid>
+<pubDate>Mon, 07 Dec 2026 18:55:00 +0600</pubDate>
+</item>
+<item>
+<title>Every framework should ship agent skills: without them, the agent in one test ignored all 69 bundled guides</title>
+<link>https://flaviocopes.com/framework-agent-skills</link>
+<description>In the author's single test, an agent with skills read the bundled docs.</description>
+<source>TLDR Dev</source>
+<guid isPermaLink="true">https://flaviocopes.com/framework-agent-skills</guid>
+<pubDate>Mon, 07 Dec 2026 18:55:00 +0600</pubDate>
+</item>
+<item>
+<title>Zalando moves its mobile apps to React Native: over 90% of about 100 screens per platform now run on RN</title>
+<link>https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html</link>
+<description>OTA updates reach devices on the latest version every 1–2 weeks.</description>
+<source>TLDR Dev</source>
+<guid isPermaLink="true">https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html</guid>
+<pubDate>Fri, 11 Dec 2026 18:50:00 +0600</pubDate>
+</item>
+<item>
+<title>Cloudflare Artifacts reaches 40 million repos, each a Durable Object with embedded SQLite</title>
+<link>https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</link>
+<description>Writes serialise per repo, and no dedicated containers run.</description>
+<source>TLDR DevOps</source>
+<guid isPermaLink="true">https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</guid>
+<pubDate>Fri, 11 Dec 2026 18:42:00 +0600</pubDate>
+</item>
+<item>
+<title>GitHub's November availability report: a DR exercise restored service in 4m40s with no data loss</title>
+<link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+<description>46 of 51 production MySQL primaries now run on Azure.</description>
+<source>TLDR DevOps</source>
+<guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
+<pubDate>Fri, 11 Dec 2026 18:42:00 +0600</pubDate>
+</item>
+<item>
+<title>Critical ASP.NET RCE in a runtime compilation pipeline (CVE-2026-142748): Microsoft released fixes on 8 December</title>
+<link>https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability</link>
+<description>Wiz's write-up describes a runtime compilation pipeline flaw.</description>
+<source>TLDR DevOps</source>
+<guid isPermaLink="true">https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability</guid>
+<pubDate>Fri, 11 Dec 2026 18:42:00 +0600</pubDate>
+</item>
+<item>
+<title>Kueue adds capacity-aware admission for Karpenter; both projects need alpha feature gates</title>
+<link>https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/</link>
+<description>Jobs wait for Karpenter's capacity signal, and timeouts release reserved quota.</description>
+<source>TLDR DevOps</source>
+<guid isPermaLink="true">https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/</guid>
+<pubDate>Wed, 09 Dec 2026 18:41:00 +0600</pubDate>
+</item>
+<item>
+<title>Compressed Parquet is 10–100x faster than raw JSON for cold log search on S3</title>
+<link>https://www.datadoghq.com/blog/log-search-engine-benchmark/</link>
+<description>Parquet struggles with high-cardinality strings, where file sizes balloon.</description>
+<source>TLDR DevOps</source>
+<guid isPermaLink="true">https://www.datadoghq.com/blog/log-search-engine-benchmark/</guid>
+<pubDate>Wed, 09 Dec 2026 18:41:00 +0600</pubDate>
+</item>
+<item>
+<title>Microsoft Exchange OWA flaw CVE-2026-145693 is exploited: viewing a malicious message in Outlook on the web exposes mail</title>
+<link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693</link>
+<description>Unauthenticated attackers can read and send a victim's email when the victim views a malicious message.</description>
+<source>TLDR IT</source>
+<guid isPermaLink="true">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693</guid>
+<pubDate>Tue, 08 Dec 2026 19:51:00 +0600</pubDate>
+</item>
+<item>
+<title>A high-severity Docker Sandboxes flaw could expose OpenAI, Anthropic and GitHub credentials; it is patched</title>
+<link>https://cloudnativenow.com/features/docker-fixes-sandbox-flaw-that-could-expose-openai-anthropic-and-github-credentials/</link>
+<description>Malicious third-party software could reach API keys in sandboxes.</description>
+<source>TLDR DevOps</source>
+<guid isPermaLink="true">https://cloudnativenow.com/features/docker-fixes-sandbox-flaw-that-could-expose-openai-anthropic-and-github-credentials/</guid>
+<pubDate>Mon, 07 Dec 2026 18:46:00 +0600</pubDate>
+</item>
+<item>
+<title>Chrome stops trusting ECDSA P-256 CA keys on 15 March: check your certificate chains now</title>
+<link>https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/</link>
+<description>Chrome drops trust for certificates chaining to these CA keys.</description>
+<source>TLDR</source>
+<guid isPermaLink="true">https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/</guid>
+<pubDate>Mon, 07 Dec 2026 18:05:00 +0600</pubDate>
+</item>
+<item>
+<title>Why ESLint won't be rewritten in Rust: plugins and volunteers matter more than speed</title>
+<link>https://javascriptweekly.com/issues/814</link>
+<description>Nicholas Zakas argues the plugin ecosystem decides it.</description>
+<source>JavaScript Weekly</source>
+<guid isPermaLink="true">https://javascriptweekly.com/issues/814</guid>
+<pubDate>Wed, 09 Dec 2026 01:25:00 +0600</pubDate>
+</item>
+<item>
+<title>Qwen4 is nondeterministic at temperature 0; outputs diverge from about token 2,052</title>
+<link>https://siddhantkhare.com/writing/nine-strange-things-qwen4-did</link>
+<description>Floating-point ordering in sparse attention and expert routing causes it.</description>
+<source>TLDR AI</source>
+<guid isPermaLink="true">https://siddhantkhare.com/writing/nine-strange-things-qwen4-did</guid>
+<pubDate>Tue, 08 Dec 2026 20:58:00 +0600</pubDate>
+</item>
+<item>
+<title>GitHub's gh secure turns on five settings for a public repo in two minutes</title>
+<link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
+<description>Branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot and CodeQL.</description>
+<source>TLDR</source>
+<guid isPermaLink="true">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
+<pubDate>Wed, 09 Dec 2026 17:58:00 +0600</pubDate>
+</item>
+<item>
+<title>Intercom moves a 2M-line Ember app to React behind a Shadow DOM bridge; Miro finishes in 30 working days</title>
+<link>https://react.statuscode.com/issues/501</link>
+<description>Miro's six-year React move finished in 30 working days, with coding agents helping the last stretch.</description>
+<source>React Status</source>
+<guid isPermaLink="true">https://react.statuscode.com/issues/501</guid>
+<pubDate>Fri, 11 Dec 2026 23:53:00 +0600</pubDate>
+</item>
+<item>
+<title>Railway: fewer than 50 staff run their own bare-metal cloud, and the founder says servers pay back in 2.5 months</title>
+<link>https://open.substack.com/pub/pragmaticengineer/p/building-a-bare-metal-cloud-provider</link>
+<description>Jake Cooper's figures are self-reported: fewer than 50 people serve 5M+ users, per-server payback about 2.5 months against the usual four years, and about 70% of users are now AI agents.</description>
+<source>The Pragmatic Engineer</source>
+<guid isPermaLink="true">https://open.substack.com/pub/pragmaticengineer/p/building-a-bare-metal-cloud-provider</guid>
+<pubDate>Wed, 09 Dec 2026 22:30:00 +0600</pubDate>
+</item>
+<item>
+<title>Classic RAG, GraphRAG and agentic RAG differ on two axes: index shape and control flow</title>
+<link>https://open.substack.com/pub/designgurus/p/classic-rag-vs-graphrag-vs-agentic</link>
+<description>GraphRAG changes the index (entities, relations, community summaries) for cross-document questions.</description>
+<source>System Design Nuggets</source>
+<guid isPermaLink="true">https://open.substack.com/pub/designgurus/p/classic-rag-vs-graphrag-vs-agentic</guid>
+<pubDate>Sat, 12 Dec 2026 22:41:00 +0600</pubDate>
+</item>
+<item>
+<title>Cookies, sessions, JWT and PASETO sit on two layers: where auth state lives, and how it travels</title>
+<link>https://open.substack.com/pub/designgurus/p/cookies-sessions-jwt-and-paseto-how</link>
+<description>The author argues the debate is unproductive because those are separate decisions.</description>
+<source>System Design Nuggets</source>
+<guid isPermaLink="true">https://open.substack.com/pub/designgurus/p/cookies-sessions-jwt-and-paseto-how</guid>
+<pubDate>Tue, 08 Dec 2026 21:17:00 +0600</pubDate>
+</item>
+<item>
+<title>A 70B model needs about 140 GB of weights at 2 bytes per parameter, more than an 80 GB GPU holds</title>
+<link>https://open.substack.com/pub/systemdesignone/p/how-llm-inference-works-at-scale</link>
+<description>Explains vLLM PagedAttention, SGLang RadixAttention and llama.cpp quantisation.</description>
+<source>Neo Kim, System Design One</source>
+<guid isPermaLink="true">https://open.substack.com/pub/systemdesignone/p/how-llm-inference-works-at-scale</guid>
+<pubDate>Tue, 08 Dec 2026 20:15:00 +0600</pubDate>
+</item>
+<item>
+<title>Adding a component takes an afternoon; owning it takes years, so ask questions first</title>
+<link>https://open.substack.com/pub/designgurus/p/before-you-add-a-cache-queue-or-service</link>
+<description>The costs: failure modes, operations, cognitive load, observability, security and coupling.</description>
+<source>System Design Nuggets</source>
+<guid isPermaLink="true">https://open.substack.com/pub/designgurus/p/before-you-add-a-cache-queue-or-service</guid>
+<pubDate>Thu, 10 Dec 2026 10:03:00 +0600</pubDate>
+</item>
+<item>
+<title>One backend, ten architectures: a monolith and one relational database win at about 100 users</title>
+<link>https://open.substack.com/pub/designgurus/p/10-ways-to-design-the-same-backend</link>
+<description>Reads outnumber writes by one to two orders of magnitude, which shapes feed design.</description>
+<source>System Design Nuggets</source>
+<guid isPermaLink="true">https://open.substack.com/pub/designgurus/p/10-ways-to-design-the-same-backend</guid>
+<pubDate>Wed, 09 Dec 2026 19:55:00 +0600</pubDate>
+</item>
+<item>
+<title>Independent deployability is the test for service boundaries; a distributed monolith is the failure case</title>
+<link>https://open.substack.com/pub/softwarearchitectureguild/p/book-review-building-microservices-2nd-edition</link>
+<description>A review of Building Microservices, 2nd edition.</description>
+<source>Software Architecture Guild</source>
+<guid isPermaLink="true">https://open.substack.com/pub/softwarearchitectureguild/p/book-review-building-microservices-2nd-edition</guid>
+<pubDate>Fri, 11 Dec 2026 12:02:00 +0600</pubDate>
+</item>
+<item>
+<title>Domain-driven design explained: bounded contexts, aggregates and ubiquitous language</title>
+<link>https://open.substack.com/pub/bytebytego/p/domain-driven-design-ddd-demystified-182</link>
+<description>Frames DDD as keeping the business domain central.</description>
+<source>ByteByteGo</source>
+<guid isPermaLink="true">https://open.substack.com/pub/bytebytego/p/domain-driven-design-ddd-demystified-182</guid>
+<pubDate>Fri, 11 Dec 2026 22:35:00 +0600</pubDate>
+</item>
+<item>
+<title>Prompt injection arrives through documents the model reads: limit tools and enforce permissions in code</title>
+<link>https://open.substack.com/pub/systemdesignone/p/advanced-ai-concepts-for-software-engineers</link>
+<description>Instructions alone do not protect an AI app.</description>
+<source>Neo Kim, System Design One</source>
+<guid isPermaLink="true">https://open.substack.com/pub/systemdesignone/p/advanced-ai-concepts-for-software-engineers</guid>
+<pubDate>Thu, 10 Dec 2026 20:10:00 +0600</pubDate>
+</item>
+<item>
+<title>A plan that runs a company fits on one page, and cash runway is the line most plans omit</title>
+<link>https://open.substack.com/pub/thefoundercorner/p/the-2027-founder-survival-kit</link>
+<description>CB Insights' 111 startup post-mortems: 38% ran out of cash or failed to raise, and 35% had no market need.</description>
+<source>The Founders Corner</source>
+<guid isPermaLink="true">https://open.substack.com/pub/thefoundercorner/p/the-2027-founder-survival-kit</guid>
+<pubDate>Wed, 09 Dec 2026 15:03:00 +0600</pubDate>
+</item>
+<item>
+<title>ICONIQ puts average AI-product gross margin at 45% in 2025, rising to 59% by 2027</title>
+<link>https://open.substack.com/pub/thefoundercorner/p/tesla-spacex-merger-talks-end-exa-500m-rogo-series-e-weekly-recap</link>
+<description>a16z says gross versus net revenue reporting can move an AI company's annual revenue from $10M to $100M.</description>
+<source>The Founders Corner</source>
+<guid isPermaLink="true">https://open.substack.com/pub/thefoundercorner/p/tesla-spacex-merger-talks-end-exa-500m-rogo-series-e-weekly-recap</guid>
+<pubDate>Sat, 12 Dec 2026 21:55:00 +0600</pubDate>
+</item>
+<item>
+<title>Deals die when buyers hear business pain but not personal pain</title>
+<link>https://open.substack.com/pub/thefoundercorner/p/60-of-sales-deals-die-without-a-decision</link>
+<description>A CEB study of 3,000 B2B buyers found personal value had about twice the impact of business value.</description>
+<source>The Founders Corner</source>
+<guid isPermaLink="true">https://open.substack.com/pub/thefoundercorner/p/60-of-sales-deals-die-without-a-decision</guid>
+<pubDate>Thu, 10 Dec 2026 15:03:00 +0600</pubDate>
+</item>
+<item>
+<title>Every product needs email: PostHog sent 5.5M emails in 30 days, 44% opened, 1.7% clicked</title>
+<link>https://open.substack.com/pub/productforengineers/p/every-product-needs-email</link>
+<description>Onboarding-email clickers were about twice as likely to start a second product within two weeks (8.7% against 3.7%).</description>
+<source>build mode by PostHog</source>
+<guid isPermaLink="true">https://open.substack.com/pub/productforengineers/p/every-product-needs-email</guid>
+<pubDate>Tue, 08 Dec 2026 01:22:00 +0600</pubDate>
+</item>
+<item>
+<title>Stripe's top 100 fastest-growing AI companies: payment volume more than tripled from 2025 to 2026</title>
+<link>https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data</link>
+<description>The broader AI market grew 22% over the same period.</description>
+<source>TLDR Founders</source>
+<guid isPermaLink="true">https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data</guid>
+<pubDate>Fri, 11 Dec 2026 19:46:00 +0600</pubDate>
+</item>
+<item>
+<title>Matched Search Console rows failed a click or impression check 71.1% of the time</title>
+<link>https://www.growth-memo.com/p/everything-we-ever-wanted-to-know</link>
+<description>Across nine properties, against 0.34% for all-country page rows.</description>
+<source>TLDR Founders</source>
+<guid isPermaLink="true">https://www.growth-memo.com/p/everything-we-ever-wanted-to-know</guid>
+<pubDate>Wed, 09 Dec 2026 19:44:00 +0600</pubDate>
+</item>
+<item>
+<title>Inference costs fall 5–10x a year, but autonomous agents need about 1,000x more tokens</title>
+<link>https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/</link>
+<description>Tunguz lists four responses: firms can absorb losses, bill users, cap usage, or engineer harnesses.</description>
+<source>TLDR Founders</source>
+<guid isPermaLink="true">https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/</guid>
+<pubDate>Tue, 08 Dec 2026 19:45:00 +0600</pubDate>
+</item>
+<item>
+<title>Gamma reached $100M ARR with about 50 people after charging early</title>
+<link>https://open.substack.com/pub/thevccorner/p/gamma-pricing-playbook-100m-arr-50-people</link>
+<description>Its first paid plan was about $20 a month at the end of May 2023, and it reached $1M ARR and profitability within months.</description>
+<source>The VC Corner</source>
+<guid isPermaLink="true">https://open.substack.com/pub/thevccorner/p/gamma-pricing-playbook-100m-arr-50-people</guid>
+<pubDate>Fri, 11 Dec 2026 21:47:00 +0600</pubDate>
+</item>
+<item>
+<title>Instinct claims its cost to serve falls 10x every three months; its $1B round is unaudited</title>
+<link>https://open.substack.com/pub/theaicorner1/p/instinct-personal-ai-assistant-noah-shinn</link>
+<description>Founder Noah Shinn makes the claim; the author notes that 10x a quarter compounds to 10,000x a year, against a16z's roughly 10x a year.</description>
+<source>The AI Corner</source>
+<guid isPermaLink="true">https://open.substack.com/pub/theaicorner1/p/instinct-personal-ai-assistant-noah-shinn</guid>
+<pubDate>Mon, 07 Dec 2026 22:34:00 +0600</pubDate>
+</item>
+<item>
+<title>Finance AI's value is resolving document conflicts, not extracting invoice data</title>
+<link>https://open.substack.com/pub/aidisruption/p/the-invoice-is-not-the-product-the</link>
+<description>When a second invoice conflicts with the PO (10 ordered, 8 received, new bank details), the useful work begins.</description>
+<source>Meng Li and Guillermo Flor, AI Disruption</source>
+<guid isPermaLink="true">https://open.substack.com/pub/aidisruption/p/the-invoice-is-not-the-product-the</guid>
+<pubDate>Sat, 12 Dec 2026 17:54:00 +0600</pubDate>
+</item>
+<item>
+<title>Canva's Cora agent: one product photo becomes flyers, posts, a landing page and emails</title>
+<link>https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/</link>
+<description>A rebuild that replaced more than a dozen agents cut Canva's AI delivery costs by over 90%, per the company.</description>
+<source>TLDR Design</source>
+<guid isPermaLink="true">https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/</guid>
+<pubDate>Fri, 11 Dec 2026 19:39:00 +0600</pubDate>
+</item>
+<item>
+<title>WCAG 3 public working draft: requirements become testable outcomes that apply to any view</title>
+<link>https://hidde.blog/wcag3-better/</link>
+<description>The looser structure replaces principles and success criteria.</description>
+<source>TLDR Design</source>
+<guid isPermaLink="true">https://hidde.blog/wcag3-better/</guid>
+<pubDate>Fri, 11 Dec 2026 19:39:00 +0600</pubDate>
+</item>
+<item>
+<title>Design systems made AI-ready: about 1,000 agent tests showed doc gaps cause more failures than tooling</title>
+<link>https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/</link>
+<description>Ambiguous or incomplete docs caused more failures than the technical infrastructure.</description>
+<source>TLDR Design</source>
+<guid isPermaLink="true">https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/</guid>
+<pubDate>Wed, 09 Dec 2026 19:39:00 +0600</pubDate>
+</item>
+<item>
+<title>An agent scored 15 of 24 on design-system tasks without a skill, and 23 of 24 with it</title>
+<link>https://writing.mariusz.cc/guiding-the-guidelines-evals-in-design-systems/</link>
+<description>Each rubric pairs a golden example with severity-tagged 'evil twin' failures.</description>
+<source>TLDR Design</source>
+<guid isPermaLink="true">https://writing.mariusz.cc/guiding-the-guidelines-evals-in-design-systems/</guid>
+<pubDate>Thu, 10 Dec 2026 19:36:00 +0600</pubDate>
+</item>
+<item>
+<title>The designer you cannot afford to cut: AI-exposed 22–25 year olds are employed about 19% behind peers</title>
+<link>https://links.tldrnewsletter.com/61JMUk</link>
+<description>Teams that stop hiring juniors lose the pipeline for design judgment, the essay argues.</description>
+<source>TLDR Design</source>
+<guid isPermaLink="true">https://links.tldrnewsletter.com/61JMUk</guid>
+<pubDate>Tue, 08 Dec 2026 19:37:00 +0600</pubDate>
+</item>
+<item>
+<title>Effort is invisible until it is tied to a painful problem</title>
+<link>https://open.substack.com/pub/alifeengineered/p/nobody-cares-how-hard-you-work-c19</link>
+<description>A reprint from October 2025.</description>
+<source>A Life Engineered</source>
+<guid isPermaLink="true">https://open.substack.com/pub/alifeengineered/p/nobody-cares-how-hard-you-work-c19</guid>
+<pubDate>Wed, 09 Dec 2026 19:06:00 +0600</pubDate>
+</item>
+<item>
+<title>Use AI for facts and review, and keep writing your own judgment pieces</title>
+<link>https://open.substack.com/pub/techworldwithmilan/p/which-ai-tool-for-which-job-my-picks</link>
+<description>Claude Code for coding, ChatGPT to review Claude-written code, Claude for diagrams.</description>
+<source>Milan Milanović</source>
+<guid isPermaLink="true">https://open.substack.com/pub/techworldwithmilan/p/which-ai-tool-for-which-job-my-picks</guid>
+<pubDate>Thu, 10 Dec 2026 22:02:00 +0600</pubDate>
+</item>
+<item>
+<title>A Step-By-Step Guide To Ruining Your Best Team (James Boyer)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.T-cngy-HiLjOztVyxmCjHLvd80osOrVN89_-tBGOwO1BI3bAfhwngB7SPs9O_6aAUKzDL__A5LOdiVB_u9O4ao7ttTqN1pJoJV3-vvkQnRESyvpysxHS6iP5C9oCPIEZRKdQkQz5peEXOtcbf3DFFK0d9L9R3xgfy7Kx410wt_Y/4wh/auwF_mwVRDCZjwKxti_WVQ/h8/h001.VG2AaVvNUwIoVVXvxp0Xgu67ymV1NHGBKLEmhv2uPD0</link>
+<description>Argues that headcount is treated as power, so good work earns more work.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.T-cngy-HiLjOztVyxmCjHLvd80osOrVN89_-tBGOwO1BI3bAfhwngB7SPs9O_6aAUKzDL__A5LOdiVB_u9O4ao7ttTqN1pJoJV3-vvkQnRESyvpysxHS6iP5C9oCPIEZRKdQkQz5peEXOtcbf3DFFK0d9L9R3xgfy7Kx410wt_Y/4wh/auwF_mwVRDCZjwKxti_WVQ/h8/h001.VG2AaVvNUwIoVVXvxp0Xgu67ymV1NHGBKLEmhv2uPD0</guid>
+<pubDate>Fri, 11 Dec 2026 20:31:00 +0600</pubDate>
+</item>
+<item>
+<title>Take Asymmetric Bets (Erik Torenberg)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.m7aCxJkxjRjGEddt4b-0VWohHExOLOVxJ3nR6SgnpudYeNspgSVglR2_c__XN84LH7GYHQrUdPrlwcpFjJzbyFJFuCkFyjqUiypHuzKSX2cHoKORBM3fZhQuvgGAa1UcktXyS6bAN8jnu3WxfE05GI3CyuHBJ1FbedcjIT_mfUUQOh-j2FkYh8_jyIIhEUfj/4wh/auwF_mwVRDCZjwKxti_WVQ/h10/h001.WT8U5C8o_CFkP8PsMUaV6D94J6aedVivZBlgtOlxm1w</link>
+<description>Starting a company can buy optionality rather than add risk; a safe-looking job can cap upside.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.m7aCxJkxjRjGEddt4b-0VWohHExOLOVxJ3nR6SgnpudYeNspgSVglR2_c__XN84LH7GYHQrUdPrlwcpFjJzbyFJFuCkFyjqUiypHuzKSX2cHoKORBM3fZhQuvgGAa1UcktXyS6bAN8jnu3WxfE05GI3CyuHBJ1FbedcjIT_mfUUQOh-j2FkYh8_jyIIhEUfj/4wh/auwF_mwVRDCZjwKxti_WVQ/h10/h001.WT8U5C8o_CFkP8PsMUaV6D94J6aedVivZBlgtOlxm1w</guid>
+<pubDate>Fri, 11 Dec 2026 20:31:00 +0600</pubDate>
+</item>
+<item>
+<title>Staying Calm In The Age Of AI (Yew Jin Lim)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.6N48VNdcNreDqvHaZQlqXzxJ4zdNSr0Tqp-mdSp_EGS0flyk8SJVCqER_HF8cIGzV_lh-uqsEMifwE4rOjvdN068vBcDCdCg5CEVv0YnUNQyoRPMMnRNBZqMsTk84EQO0Sg1czlvjB3-bMBoJzEXgVikgQdHt01kb6MWUqJQ5jUi0Cuzq5KpnpKl3ioZm1bd/4wh/auwF_mwVRDCZjwKxti_WVQ/h14/h001.qm57VlOKzSDeGQ0aIyM6z5D91wESivv0SFVOLv60nf8</link>
+<description>Reframes and practical recipes for calm in a time of both opportunity and anxiety.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.6N48VNdcNreDqvHaZQlqXzxJ4zdNSr0Tqp-mdSp_EGS0flyk8SJVCqER_HF8cIGzV_lh-uqsEMifwE4rOjvdN068vBcDCdCg5CEVv0YnUNQyoRPMMnRNBZqMsTk84EQO0Sg1czlvjB3-bMBoJzEXgVikgQdHt01kb6MWUqJQ5jUi0Cuzq5KpnpKl3ioZm1bd/4wh/auwF_mwVRDCZjwKxti_WVQ/h14/h001.qm57VlOKzSDeGQ0aIyM6z5D91wESivv0SFVOLv60nf8</guid>
+<pubDate>Fri, 11 Dec 2026 20:31:00 +0600</pubDate>
+</item>
+<item>
+<title>Analytics Agent Bench: Lessons From 150+ runs (Himanshu Sikaria)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.Ira8ofUIq_P_lCLURPEgQ6EAApMjR_XenIynRB1U8JDFd5my0uut8dNzYK8reIWP2R_tb8ukil4hAwreC_QDp7tDNvj5aaRjS0Fh2aQ7YEx4l1aFLkIorkg1hKrCuvER_3HqNTUywm9zsP19Ai3w7uU4ehloLS0Ss2P_L6QHQJl1w3tiXd4cTQpVToEts7jP_eyUx0QKNO2WEM5bdaMs4A/4wh/auwF_mwVRDCZjwKxti_WVQ/h16/h001.S3uqqRqvSeylmSCkU8SLh-qJk1Qm8IEaruyAMJjnda0</link>
+<description>Serving the SQL analysts had already run took an analytics agent from 32% to 83% on 107 real questions.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.Ira8ofUIq_P_lCLURPEgQ6EAApMjR_XenIynRB1U8JDFd5my0uut8dNzYK8reIWP2R_tb8ukil4hAwreC_QDp7tDNvj5aaRjS0Fh2aQ7YEx4l1aFLkIorkg1hKrCuvER_3HqNTUywm9zsP19Ai3w7uU4ehloLS0Ss2P_L6QHQJl1w3tiXd4cTQpVToEts7jP_eyUx0QKNO2WEM5bdaMs4A/4wh/auwF_mwVRDCZjwKxti_WVQ/h16/h001.S3uqqRqvSeylmSCkU8SLh-qJk1Qm8IEaruyAMJjnda0</guid>
+<pubDate>Fri, 11 Dec 2026 20:31:00 +0600</pubDate>
+</item>
+<item>
+<title>An Introduction To Uncertainty In Machine Learning (Christian Henning)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.Ira8ofUIq_P_lCLURPEgQ2Ee8HCYTmnHy7bmdzapxqEpxEbFgxE2qFPiGH7wrKxTB_juLwT_kkrjzbe4Zi5ZfQwUGbo8SmOW7MSERmQ8Dm1EgvQzl0MQHTlLkGLOYycPGZ64B620sj8G9RXP56iRT3pMcZoV9YpYJygctHMh_KPnyHZl9VIvKW7vf7nb6VQA/4wh/auwF_mwVRDCZjwKxti_WVQ/h17/h001.nT9ZHtzI7LOuoNs_BLXzoEZiWZwELERDu6i-syrpPKM</link>
+<description>Every model makes an assumption about uncertainty; where data is rare, that assumption decides the answer.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.Ira8ofUIq_P_lCLURPEgQ2Ee8HCYTmnHy7bmdzapxqEpxEbFgxE2qFPiGH7wrKxTB_juLwT_kkrjzbe4Zi5ZfQwUGbo8SmOW7MSERmQ8Dm1EgvQzl0MQHTlLkGLOYycPGZ64B620sj8G9RXP56iRT3pMcZoV9YpYJygctHMh_KPnyHZl9VIvKW7vf7nb6VQA/4wh/auwF_mwVRDCZjwKxti_WVQ/h17/h001.nT9ZHtzI7LOuoNs_BLXzoEZiWZwELERDu6i-syrpPKM</guid>
+<pubDate>Fri, 11 Dec 2026 20:31:00 +0600</pubDate>
+</item>
+<item>
+<title>I Don't Want A Lesson In Computer Science! (Hannes Mühleisen)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.biwauLeAd2Zg7_5VVe_dVHRia2Y3lBFW6DK8H6F9IpbB3LgRlcQxaa4fASun-ZDrPWAs9nTJ8fV2jzU_000Y6HXvqvapCN-juMcSy2e9UGlxyMB9QUM7QsJmaVF8j2JTVkBGpD4Pj574L3IGJc5R7zg8zmey78FDiNBOfcan8DpC08ZMTHHZcozIvAOPaKbn/4wh/auwF_mwVRDCZjwKxti_WVQ/h18/h001.l9RYnej_cdcJK0_JyqES1fTtppy35zS4m9Md50hvpKs</link>
+<description>DuckDB plus Star Trek crew dialogue, to test whether Claude can play the Enterprise computer.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.biwauLeAd2Zg7_5VVe_dVHRia2Y3lBFW6DK8H6F9IpbB3LgRlcQxaa4fASun-ZDrPWAs9nTJ8fV2jzU_000Y6HXvqvapCN-juMcSy2e9UGlxyMB9QUM7QsJmaVF8j2JTVkBGpD4Pj574L3IGJc5R7zg8zmey78FDiNBOfcan8DpC08ZMTHHZcozIvAOPaKbn/4wh/auwF_mwVRDCZjwKxti_WVQ/h18/h001.l9RYnej_cdcJK0_JyqES1fTtppy35zS4m9Md50hvpKs</guid>
+<pubDate>Fri, 11 Dec 2026 20:31:00 +0600</pubDate>
+</item>
+<item>
+<title>What I Tell New Execs Who Can’t Decide (Jenny Wanger)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.Vg_zfBShUmhkzLEnabv-SEKaNsSewKkPlH5pbd2ckUHsfE3oJZbL9Zyrclrx367ap6w7Gz4KmUDCi1GMXTcMUDPituBL9mwW7qA86e24qmBraFpVklbr8gjTuonhs0kUKt4tD-fqn4p1QY_5S3Nxy65swtqLrNVcpwAA0ObDUZSQqhRjtwrw0VJ-EeFmgH_BhlY8puWENl4_qc8mcf816g/4we/atOju58BQLGrQu_LtBYP1g/h7/h001.c8bu74fxIA77wQ1cGzynn7I2ckwxMkiUmESSSTbsbxE</link>
+<description>As you move up, the question shifts from how to succeed in this context to how to change the context.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.Vg_zfBShUmhkzLEnabv-SEKaNsSewKkPlH5pbd2ckUHsfE3oJZbL9Zyrclrx367ap6w7Gz4KmUDCi1GMXTcMUDPituBL9mwW7qA86e24qmBraFpVklbr8gjTuonhs0kUKt4tD-fqn4p1QY_5S3Nxy65swtqLrNVcpwAA0ObDUZSQqhRjtwrw0VJ-EeFmgH_BhlY8puWENl4_qc8mcf816g/4we/atOju58BQLGrQu_LtBYP1g/h7/h001.c8bu74fxIA77wQ1cGzynn7I2ckwxMkiUmESSSTbsbxE</guid>
+<pubDate>Tue, 08 Dec 2026 20:45:00 +0600</pubDate>
+</item>
+<item>
+<title>Seven Phrases I Stole From Staff Engineers (Louise Deason)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.WjplEBHoYsVAvmS39jW9CSn39YqNg2QOSF949GknfdbhbZQOVZRWyUXJtFuKgn2z5IajBRwVFW1XZxs2k3IxU_KZFZJhNCe7B3A6-YAXdNNUznE9RN2tIUOMKr4pRmglaT1mxeQxkOSdN-OEFOZGIJ4vJcRUo1VrE4q3ue3IP9OSdlUvuD2lGXtkoODVGof5nwp2QmsgLJHOWzIzoYUdkw/4we/atOju58BQLGrQu_LtBYP1g/h8/h001.E9k9ga9-v1KLwpAPnkO94o7FP1z8B0t61MrOvp6m8pk</link>
+<description>Seven phrases, each with the underlying move it performs in a meeting.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.WjplEBHoYsVAvmS39jW9CSn39YqNg2QOSF949GknfdbhbZQOVZRWyUXJtFuKgn2z5IajBRwVFW1XZxs2k3IxU_KZFZJhNCe7B3A6-YAXdNNUznE9RN2tIUOMKr4pRmglaT1mxeQxkOSdN-OEFOZGIJ4vJcRUo1VrE4q3ue3IP9OSdlUvuD2lGXtkoODVGof5nwp2QmsgLJHOWzIzoYUdkw/4we/atOju58BQLGrQu_LtBYP1g/h8/h001.E9k9ga9-v1KLwpAPnkO94o7FP1z8B0t61MrOvp6m8pk</guid>
+<pubDate>Tue, 08 Dec 2026 20:45:00 +0600</pubDate>
+</item>
+<item>
+<title>Maker's Schedule, Agent's Schedule (Francisco Trindade)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.TDQMwwTUsDB62J0OSnrlnC7hDkw4706MpT52p8E66D4CyRlg-YhmnHf0iTVw1n4MY3_8iXWOtfX5EJRsCL6WH8c4STy0exvVrznqK1mVVaDkCvxRE8k-OPMHzjzSPxg-ILJZssEH_MqUpGUmlvBWVfoasg8GwtrRyaDRh7eNyjHTEOst8nqv0v8CTQYXlIGnoCbWjcBsWXzDuJqxORaQfA/4we/atOju58BQLGrQu_LtBYP1g/h10/h001.jAjyauS5PaNyUm-sYzO_QbYW_oUW3v4BWBO4WLV2hNM</link>
+<description>More agents running will not make you deliver more; engineers need to act differently, not just adopt tools.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.TDQMwwTUsDB62J0OSnrlnC7hDkw4706MpT52p8E66D4CyRlg-YhmnHf0iTVw1n4MY3_8iXWOtfX5EJRsCL6WH8c4STy0exvVrznqK1mVVaDkCvxRE8k-OPMHzjzSPxg-ILJZssEH_MqUpGUmlvBWVfoasg8GwtrRyaDRh7eNyjHTEOst8nqv0v8CTQYXlIGnoCbWjcBsWXzDuJqxORaQfA/4we/atOju58BQLGrQu_LtBYP1g/h10/h001.jAjyauS5PaNyUm-sYzO_QbYW_oUW3v4BWBO4WLV2hNM</guid>
+<pubDate>Tue, 08 Dec 2026 20:45:00 +0600</pubDate>
+</item>
+<item>
+<title>Building Correct Systems Software (Marc Brooker)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.J3WaaJcD-G_P1A1xsf5CHmF3HPiQaVRuAY5NuP_-JZVQb3mgyo-zrymhvDNwfRAnJGX2R_3ACWAxwWNdaDVtu_USvqMV2Rpvl1gVEeqGHWjO9xeYybskinYVwD2n0J9GNFSuOrbd_i8jUF088OWyTzHHYiJ5G4lad3ib9mk2Q3yX6CD_lvm0kb1HRceFVK9q/4we/atOju58BQLGrQu_LtBYP1g/h13/h001.8dd2am5NpXb7tQfA2uIiKQincQV7NQy01Oiy86EVwmw</link>
+<description>Walks through lease client, a distributed lock client on Aurora DSQL or DynamoDB, as a model of current best practice.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.J3WaaJcD-G_P1A1xsf5CHmF3HPiQaVRuAY5NuP_-JZVQb3mgyo-zrymhvDNwfRAnJGX2R_3ACWAxwWNdaDVtu_USvqMV2Rpvl1gVEeqGHWjO9xeYybskinYVwD2n0J9GNFSuOrbd_i8jUF088OWyTzHHYiJ5G4lad3ib9mk2Q3yX6CD_lvm0kb1HRceFVK9q/4we/atOju58BQLGrQu_LtBYP1g/h13/h001.8dd2am5NpXb7tQfA2uIiKQincQV7NQy01Oiy86EVwmw</guid>
+<pubDate>Tue, 08 Dec 2026 20:45:00 +0600</pubDate>
+</item>
+<item>
+<title>Approaching Security As Risks Accelerate (Will Larson)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.WjplEBHoYsVAvmS39jW9CfnPWRvt_7o-yhGedjTX_Qzmsql9zPYvqeMGxY60z7ugYeGhFhXGLhbc-lNCsqchWX_k_7DAmXZmAxVD5sdmYn7OfX-N5aErOc_PMqNUJ13mqs5wFKCQBCz1Y28gaRTsrcEkVO4jhRl1IMjpaTEMHdU/4we/atOju58BQLGrQu_LtBYP1g/h15/h001.RMUFsQgIEvX2jOkSzIMUniEqOq7tupSS1JhRloRoifw</link>
+<description>Imprint's high-level strategy as the rate of security findings keeps accelerating.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.WjplEBHoYsVAvmS39jW9CfnPWRvt_7o-yhGedjTX_Qzmsql9zPYvqeMGxY60z7ugYeGhFhXGLhbc-lNCsqchWX_k_7DAmXZmAxVD5sdmYn7OfX-N5aErOc_PMqNUJ13mqs5wFKCQBCz1Y28gaRTsrcEkVO4jhRl1IMjpaTEMHdU/4we/atOju58BQLGrQu_LtBYP1g/h15/h001.RMUFsQgIEvX2jOkSzIMUniEqOq7tupSS1JhRloRoifw</guid>
+<pubDate>Tue, 08 Dec 2026 20:45:00 +0600</pubDate>
+</item>
+<item>
+<title>2027 Predictions (Tomasz Tunguz)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.NxDti-hLnxnUue0yjhAbRyUN6qf-LhUmCo63mvnd0lJ73TcW9VRA2Xy85j0OmQN7rmF4Y_oqe0ocxpqY6ZG2gmRhf48WUJZM09B8U0PzdAruiLtbjqdzMIbvB-DZ1TS4XQGYDgkdJ6WcUOQeKQi_sPIggfZJpCVt23itQSguRgM/4we/atOju58BQLGrQu_LtBYP1g/h16/h001.qRfDxjh0upW5riOfJA-ApIVLrP5o6ECf-LfV2WO52UA</link>
+<description>Enterprises that own their own models; Nvidia drops to 50% of new AI GPU revenue; a frontier-class model runs locally on a phone.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.NxDti-hLnxnUue0yjhAbRyUN6qf-LhUmCo63mvnd0lJ73TcW9VRA2Xy85j0OmQN7rmF4Y_oqe0ocxpqY6ZG2gmRhf48WUJZM09B8U0PzdAruiLtbjqdzMIbvB-DZ1TS4XQGYDgkdJ6WcUOQeKQi_sPIggfZJpCVt23itQSguRgM/4we/atOju58BQLGrQu_LtBYP1g/h16/h001.qRfDxjh0upW5riOfJA-ApIVLrP5o6ECf-LfV2WO52UA</guid>
+<pubDate>Tue, 08 Dec 2026 20:45:00 +0600</pubDate>
+</item>
+<item>
+<title>How To Build A Claude Code Harness With Hooks And Tests (Muhammed Ali)</title>
+<link>https://link.mail.beehiiv.com/ss/c/u001.J3WaaJcD-G_P1A1xsf5CHkHxNdElOGE-1-ypXEJZwjbtVUDj4HpAnojRPb4B3CS8AW5yg-VHwllXHjmh4XIUtWW5rIYyqLPrFPwQ0p7UbHJ427-uFUPrYcNjgoygYpdxmt2uStF2VuAD2gcNP3bcAzYtGXsNmyRFwht6IltzLIy8UU8MNtOa7BSZrhbl2ChL0rLHVrAOuYt-ha2VzrddPg/4we/atOju58BQLGrQu_LtBYP1g/h17/h001.AG3ImvKtJPeDhT0rng-SHPUuu5pBfsYOfthtfR5tXb0</link>
+<description>A seven-layer workflow for Claude Code with a saved plan, milestone checks and a stop hook that feeds failures back.</description>
+<source>Pointer</source>
+<guid isPermaLink="true">https://link.mail.beehiiv.com/ss/c/u001.J3WaaJcD-G_P1A1xsf5CHkHxNdElOGE-1-ypXEJZwjbtVUDj4HpAnojRPb4B3CS8AW5yg-VHwllXHjmh4XIUtWW5rIYyqLPrFPwQ0p7UbHJ427-uFUPrYcNjgoygYpdxmt2uStF2VuAD2gcNP3bcAzYtGXsNmyRFwht6IltzLIy8UU8MNtOa7BSZrhbl2ChL0rLHVrAOuYt-ha2VzrddPg/4we/atOju58BQLGrQu_LtBYP1g/h17/h001.AG3ImvKtJPeDhT0rng-SHPUuu5pBfsYOfthtfR5tXb0</guid>
+<pubDate>Tue, 08 Dec 2026 20:45:00 +0600</pubDate>
+</item>
+<item>
+<title>Cloudflare: plans to suspend 1.1.1.1 in Belgium on 2 January rather than comply with a copyright-blocking order; it is appealing.</title>
+<link>https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913</link>
+<description>plans to suspend 1.1.1.1 in Belgium on 2 January rather than comply with a copyright-blocking order; it is appealing.</description>
+<source>TLDR IT</source>
+<guid isPermaLink="true">https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913</guid>
+<pubDate>Fri, 11 Dec 2026 19:51:00 +0600</pubDate>
+</item>
+<item>
+<title>LG Energy Solution: production stopped at all 15 factories worldwide after a cyberattack; seven South Korean sites had resumed by Monday afternoon.</title>
+<link>https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932</link>
+<description>production stopped at all 15 factories worldwide after a cyberattack; seven South Korean sites had resumed by Monday afternoon.</description>
+<source>TLDR IT</source>
+<guid isPermaLink="true">https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932</guid>
+<pubDate>Tue, 08 Dec 2026 19:51:00 +0600</pubDate>
+</item>
+<item>
+<title>Gemini prices: Gemini 4 Carbon and Argon go to $4 per million input and $20 per million output after intro discounts; Gemini 3.8 Flash doubles on 1 January.</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004</link>
+<description>Gemini 4 Carbon and Argon go to $4 per million input and $20 per million output after intro discounts; Gemini 3.8 Flash doubles on 1 January.</description>
+<source>TLDR IT</source>
+<guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004</guid>
+<pubDate>Tue, 08 Dec 2026 19:51:00 +0600</pubDate>
+</item>
+<item>
+<title>Anything: editing ends 11 December, hosting ends 4 January, and exports are possible until 4 March. The company reached a $100M valuation a year ago.</title>
+<link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+<description>editing ends 11 December, hosting ends 4 January, and exports are possible until 4 March.</description>
+<source>TLDR Design</source>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</guid>
+<pubDate>Fri, 11 Dec 2026 19:39:00 +0600</pubDate>
+</item>
+<item>
+<title>Fortra: revoked all Cobalt Strike licences after a suspected AI-powered intrusion; the company found no evidence of compromised customer data.</title>
+<link>https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353</link>
+<description>revoked all Cobalt Strike licences after a suspected AI-powered intrusion; the company found no evidence of compromised customer data.</description>
+<source>TLDR IT</source>
+<guid isPermaLink="true">https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353</guid>
+<pubDate>Wed, 09 Dec 2026 19:51:00 +0600</pubDate>
+</item>
+<item>
+<title>EU cloud gatekeepers: Brussels designates AWS and Azure under the Digital Markets Act, with six months to comply. Amazon will appeal.</title>
+<link>https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268</link>
+<description>Brussels designates AWS and Azure under the Digital Markets Act, with six months to comply.</description>
+<source>TLDR IT</source>
+<guid isPermaLink="true">https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268</guid>
+<pubDate>Wed, 09 Dec 2026 19:51:00 +0600</pubDate>
+</item>
+<item>
+<title>EY: 58% of employees say checking AI agents’ work takes more effort than doing the task. 95% use AI at work; only 35% say workflows were redesigned.</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621</link>
+<description>58% of employees say checking AI agents’ work takes more effort than doing the task.</description>
+<source>TLDR IT</source>
+<guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621</guid>
+<pubDate>Thu, 10 Dec 2026 19:50:00 +0600</pubDate>
+</item>
+<item>
+<title>OpenAI: annualised revenue has hovered at about $50B for two months, despite new flagship models, and missed quarterly growth projections.</title>
+<link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+<description>annualised revenue has hovered at about $50B for two months, despite new flagship models, and missed quarterly growth projections.</description>
+<source>TLDR IT</source>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
+<pubDate>Mon, 07 Dec 2026 19:51:00 +0600</pubDate>
+</item>
+<item>
+<title>Next.js: 16.5 adds experimental Go route handlers. One production-workload benchmark shows a Go route using 81% less CPU than its TypeScript equivalent; vendor benchmark.</title>
+<link>https://nextjs.org/blog/next-16-5</link>
+<description>16.5 adds experimental Go route handlers.</description>
+<source>Fireship, Bytes #545</source>
+<guid isPermaLink="true">https://nextjs.org/blog/next-16-5</guid>
+<pubDate>Sat, 12 Dec 2026 01:54:00 +0600</pubDate>
+</item>
+<item>
+<title>React Testing Library: a custom DOM cut test time 32–54% on real projects, but it covers component tests only: no scripts, navigation or layout.</title>
+<link>https://reactdigest.net/newsletters/2430</link>
+<description>a custom DOM cut test time 32–54% on real projects, but it covers component tests only: no scripts, navigation or layout.</description>
+<source>React Digest</source>
+<guid isPermaLink="true">https://reactdigest.net/newsletters/2430</guid>
+<pubDate>Mon, 14 Dec 2026 01:28:00 +0600</pubDate>
+</item>
+<item>
+<title>Chrome: CSS Wrapped 2026 lists 30+ features. Chrome also stops trusting ECDSA P-256 CA certificates from March 2027, a concrete ops deadline.</title>
+<link>https://frontendfoc.us/issues/770</link>
+<description>CSS Wrapped 2026 lists 30+ features.</description>
+<source>Frontend Focus #770</source>
+<guid isPermaLink="true">https://frontendfoc.us/issues/770</guid>
+<pubDate>Thu, 10 Dec 2026 00:04:00 +0600</pubDate>
+</item>
+<item>
+<title>Claude Code 2.1.340: acceptEdits no longer auto-approves mv, and Auto mode can block allowlisted actions. A nightly job stalled on a confirm prompt after the upgrade. Relevant to unattended runs; check the official changelog.</title>
+<link>https://open.substack.com/pub/aidisruption/p/claude-code-21340-6-real-behavior</link>
+<description>acceptEdits no longer auto-approves mv, and Auto mode can block allowlisted actions.</description>
+<source>Meng Li, AI Disruption</source>
+<guid isPermaLink="true">https://open.substack.com/pub/aidisruption/p/claude-code-21340-6-real-behavior</guid>
+<pubDate>Fri, 11 Dec 2026 16:58:00 +0600</pubDate>
+</item>
+<item>
+<title>Nano Banana 3: tap-to-edit objects, layer splitting, transparent PNG and editable SVG export. Priced at $1.50 per million input tokens and $30 per million output tokens.</title>
+<link>https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/</link>
+<description>tap-to-edit objects, layer splitting, transparent PNG and editable SVG export.</description>
+<source>TLDR Design</source>
+<guid isPermaLink="true">https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/</guid>
+<pubDate>Thu, 10 Dec 2026 19:36:00 +0600</pubDate>
+</item>
+<item>
+<title>Apple: developers could distribute AI agents alongside apps, and Siri could drive them. Exploratory.</title>
+<link>https://www.digitaltrends.com/phones/apples-next-app-store-idea-is-ai-that-uses-apps-so-you-dont-have-to/</link>
+<description>developers could distribute AI agents alongside apps, and Siri could drive them.</description>
+<source>TLDR Design</source>
+<guid isPermaLink="true">https://www.digitaltrends.com/phones/apples-next-app-store-idea-is-ai-that-uses-apps-so-you-dont-have-to/</guid>
+<pubDate>Tue, 08 Dec 2026 19:37:00 +0600</pubDate>
+</item>
+</channel>
+</rss>
